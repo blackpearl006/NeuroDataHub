@@ -126,28 +126,44 @@ def validate_catalog(errors: list[str], warnings: list[str]) -> list[dict[str, s
     return rows
 
 
-def validate_csv_files(errors: list[str]) -> None:
-    """Validate demographics_summary.csv and goto2.csv structure."""
+def validate_csv_files(rows: list[dict[str, str]], errors: list[str], warnings: list[str]) -> None:
+    """Validate demographics_summary.csv and goto2.csv structure and dataset key parity."""
+    tsv_datasets = {(r.get("DATASET") or "").strip() for r in rows if (r.get("DATASET") or "").strip()}
+
     if not DEMOGRAPHICS_PATH.exists():
         errors.append("Missing docs/assets/demographics_summary.csv")
     else:
         with DEMOGRAPHICS_PATH.open(newline="", encoding="utf-8") as fh:
-            rows = list(csv.reader(fh))
-        if len(rows) < 2:
+            demo_rows = list(csv.reader(fh))
+        if len(demo_rows) < 2:
             errors.append("demographics_summary.csv has no data rows")
-        for idx, row in enumerate(rows[1:], start=2):
+        demo_datasets: set[str] = set()
+        for idx, row in enumerate(demo_rows[1:], start=2):
             if len(row) != 4:
                 errors.append(f"demographics_summary.csv line {idx}: expected 4 columns, got {len(row)}")
                 break
+            if row[0].strip():
+                demo_datasets.add(row[0].strip())
+
+        unknown_demo = sorted(demo_datasets - tsv_datasets)
+        if unknown_demo:
+            errors.append(
+                f"demographics_summary.csv contains dataset IDs not in data_updated.tsv: {unknown_demo}"
+            )
+        missing_demo = sorted(tsv_datasets - demo_datasets)
+        if missing_demo:
+            warnings.append(
+                f"Datasets in data_updated.tsv missing from demographics_summary.csv: {missing_demo}"
+            )
 
     if not RECOMMENDATIONS_PATH.exists():
         errors.append("Missing docs/assets/goto2.csv")
     else:
         with RECOMMENDATIONS_PATH.open(newline="", encoding="utf-8") as fh:
-            rows = list(csv.reader(fh))
-        if len(rows) < 2:
+            rec_rows = list(csv.reader(fh))
+        if len(rec_rows) < 2:
             errors.append("goto2.csv has no data rows")
-        for idx, row in enumerate(rows[1:], start=2):
+        for idx, row in enumerate(rec_rows[1:], start=2):
             if len(row) < 8:
                 errors.append(f"goto2.csv line {idx}: expected >= 8 columns, got {len(row)}")
                 break
@@ -212,7 +228,7 @@ def main() -> int:
     warnings: list[str] = []
 
     rows = validate_catalog(errors, warnings)
-    validate_csv_files(errors)
+    validate_csv_files(rows, errors, warnings)
     validate_images(rows, errors, warnings)
     validate_html_and_sitemap(errors)
 

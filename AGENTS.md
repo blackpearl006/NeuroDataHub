@@ -78,12 +78,11 @@ python3 -m http.server 8000
 
 > Fill in the sections below (and delete the `TODO` comments once answered) so every future AI agent knows your exact vision, priorities, and guardrails without guessing.
 
-### 6.1 Canonical Deployment & Construction Banner
+### 6.1 Canonical Deployment URL
 <!-- TODO(maintainer):
 - Which URL/repo is canonical long-term: `blackpearl006.github.io/NeuroDataHub/` or `neurodatahub.github.io/`?
-- When should the yellow `.construction-banner` in `index.html` be removed?
 -->
-- *Unconfigured — confirm with maintainer before removing `.construction-banner` or changing canonical URLs.*
+- *Unconfigured — confirm with maintainer before changing canonical URLs.*
 
 ### 6.2 Coupling with `neurodatahub-cli`
 <!-- TODO(maintainer):

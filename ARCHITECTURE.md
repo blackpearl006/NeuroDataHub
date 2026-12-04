@@ -31,7 +31,7 @@ No bundler or build step is required — browsers load native ES modules directl
 
 - **`index.html`**: Minimal shell containing SEO/JSON-LD metadata, modular CSS `<link>` tags in cascade order, sidebar/navbar, Home view (hero + filters + grid/table), secondary component tags, and footer.
 - **Stylesheets (`docs/css/`)**:
-  - `base.css`: Reset, typography, page containers, construction banner, footer, utilities.
+  - `base.css`: Reset, typography, page containers, footer, utilities.
   - `navigation.css`: Sidebar drawer, toggle button, overlay, navbar, mobile sidebar breakpoints.
   - `hero.css`: Hero grid, static placeholder, desktop intro cards.
   - `datasets.css`: Modern filters, noUiSlider customization, grid cards, responsive data table.
