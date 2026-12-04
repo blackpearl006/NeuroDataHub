@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <!-- SEO Meta Tags -->
     <title>NeuroDataHub - 50+ Neuroimaging Datasets for Brain Imaging Research | 50K+ Brain Scans</title>
     <meta name="description" content="Explore 50+ curated neuroimaging datasets with 50,000+ brain scans. Open-access platform for researchers, clinicians & students. Find MRI, fMRI, DWI data for neuroscience & AI research.">
-    <meta name="keywords" content="neuroimaging datasets, brain imaging data, neuroscience research, MRI datasets, fMRI data, brain scans, neuroimaging research, medical imaging, AI neuroscience, open data">
+    <meta name="keywords" content="neuroimaging datasets, brain imaging data, neuroscience research, MRI datasets, fMRI data, brain scans, neuroimaging research, medical imaging, AI neuroscience, open data, BIDS">
     <meta name="author" content="NeuroDataHub">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="canonical" href="https://blackpearl006.github.io/NeuroDataHub/">
-    
+
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="NeuroDataHub - 50+ Neuroimaging Datasets for Brain Imaging Research">
     <meta property="og:description" content="Explore 50+ curated neuroimaging datasets with 50,000+ brain scans. Open-access platform for researchers, clinicians & students in neuroscience and AI.">
@@ -21,47 +21,45 @@
     <meta property="og:image:alt" content="NeuroDataHub - Brain MRI visualization showing neuroimaging datasets">
     <meta property="og:site_name" content="NeuroDataHub">
     <meta property="og:locale" content="en_US">
-    
+
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="NeuroDataHub - 50+ Neuroimaging Datasets for Research">
     <meta name="twitter:description" content="Explore 50+ curated neuroimaging datasets with 50,000+ brain scans. Open-access platform for neuroscience & AI research.">
     <meta name="twitter:image" content="https://blackpearl006.github.io/NeuroDataHub/docs/assets/images/brain_hero.png">
     <meta name="twitter:image:alt" content="NeuroDataHub brain imaging datasets visualization">
-    
-    <!-- Additional SEO Tags -->
+
+    <!-- Theme & Browser Metadata -->
     <meta name="theme-color" content="#4CAF50">
     <meta name="msapplication-TileColor" content="#4CAF50">
-    
-    <!-- Performance Optimizations -->
-    <link rel="preload" href="docs/css/style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="docs/css/style.css"></noscript>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"></noscript>
+
+    <!-- Resource Hints -->
     <link rel="preload" href="./docs/assets/images/logo_nobg.png" as="image">
-    <link rel="preload" href="docs/js/app.js" as="script">
-    
-    <!-- DNS Prefetch for External Resources -->
     <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
     <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
     <link rel="dns-prefetch" href="//fonts.googleapis.com">
 
-    <!-- Critical CSS loaded first -->
-    <link rel="stylesheet" href="docs/css/style.css">
+    <!-- Modular Stylesheets (loaded in exact cascade order to preserve responsive rules) -->
+    <link rel="stylesheet" href="docs/css/base.css">
+    <link rel="stylesheet" href="docs/css/navigation.css">
+    <link rel="stylesheet" href="docs/css/hero.css">
+    <link rel="stylesheet" href="docs/css/datasets.css">
+    <link rel="stylesheet" href="docs/css/modal.css">
+    <link rel="stylesheet" href="docs/css/pages.css">
     <link rel="stylesheet" href="docs/css/version-history.css">
-    <!-- Google Fonts -->
+
+    <!-- External Fonts, Icons, and Slider CSS -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <link rel="icon" href="./docs/assets/images/favicon.ico" type="image/x-icon" />
-    <!-- Critical Scripts loaded first -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/nouislider@15.6.1/dist/nouislider.min.css">
+    <link rel="icon" href="./docs/assets/images/favicon.ico" type="image/x-icon">
+
+    <!-- External Libraries (deferred; execute before type="module" app entry) -->
     <script src="https://cdn.jsdelivr.net/npm/vue@2" defer></script>
-    
-    <!-- Non-critical Scripts loaded asynchronously -->
-    <link href="https://cdn.jsdelivr.net/npm/nouislider@15.6.1/dist/nouislider.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/nouislider@15.6.1/dist/nouislider.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/counterapi/dist/counter.browser.min.js" async></script>
-    
+
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-8EN1JBMMYR"></script>
     <script>
@@ -70,7 +68,7 @@
       gtag('js', new Date());
       gtag('config', 'G-8EN1JBMMYR');
     </script>
-    
+
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
@@ -127,7 +125,7 @@
         }
     }
     </script>
-    
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -171,14 +169,14 @@
         },
         "license": "https://creativecommons.org/licenses/by-sa/4.0/",
         "dateCreated": "2024-01-01",
-        "dateModified": "2025-01-01",
+        "dateModified": "2026-12-04",
         "datePublished": "2024-01-01",
         "version": "2.0",
         "distribution": [
             {
                 "@type": "DataDownload",
-                "encodingFormat": "HTML",
-                "contentUrl": "https://blackpearl006.github.io/NeuroDataHub/"
+                "encodingFormat": "text/tab-separated-values",
+                "contentUrl": "https://blackpearl006.github.io/NeuroDataHub/docs/assets/data_updated.tsv"
             }
         ],
         "includedInDataCatalog": {
@@ -202,7 +200,7 @@
         ]
     }
     </script>
-    
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -221,7 +219,7 @@
 <body>
 <div id="app">
     <!-- Sidebar Toggle Button -->
-    <button 
+    <button
         class="sidebar-toggle"
         @click="toggleSidebar"
         :class="{ active: sidebarOpen }"
@@ -232,18 +230,18 @@
         <span class="hamburger-line"></span>
     </button>
 
-    <!-- Sidebar -->
+    <!-- Slide-out Navigation Sidebar -->
     <nav class="sidebar" :class="{ open: sidebarOpen, closing: sidebarClosing }">
         <div class="sidebar-header">
-            <img 
-                src="./docs/assets/images/logo_nobg.png" 
-                alt="NeuroDataHub Logo" 
-                width="32" 
-                height="34" 
+            <img
+                src="./docs/assets/images/logo_nobg.png"
+                alt="NeuroDataHub Logo"
+                width="32"
+                height="34"
             >
             <h3>NeuroDataHub</h3>
         </div>
-        
+
         <ul class="sidebar-nav">
             <li>
                 <a @click="setCurrentPage('home')" :class="{ active: currentPage === 'home' }">
@@ -280,18 +278,6 @@
             <li class="nav-divider"></li>
             <li class="nav-section-title">Articles</li>
             <li>
-                <a @click="setCurrentPage('article-1')" :class="{ active: currentPage === 'article-1' }">
-                    <i class="fas fa-newspaper"></i>
-                    <span>Neuroimaging Best Practices</span>
-                </a>
-            </li>
-            <li>
-                <a @click="setCurrentPage('article-2')" :class="{ active: currentPage === 'article-2' }">
-                    <i class="fas fa-brain"></i>
-                    <span>AI in Neuroscience</span>
-                </a>
-            </li>
-            <li>
                 <a @click="setCurrentPage('article-3')" :class="{ active: currentPage === 'article-3' }">
                     <i class="fas fa-chart-line"></i>
                     <span>Data Harmonization Guide</span>
@@ -305,764 +291,299 @@
 
     <!-- Main Navigation Header -->
     <header class="navbar clarity-navbar" :class="{ 'sidebar-open': sidebarOpen }">
-        <a class="logo clarity-logo" href="#" @click="setCurrentPage('home')">
-            <img 
-                src="./docs/assets/images/logo_nobg.png" 
-                alt="NeuroDataHub Logo" 
-                width="40" 
-                height="42" 
-                style="vertical-align: middle; margin-right: 0.5em;" 
-            > 
+        <a class="logo clarity-logo" href="#" @click.prevent="setCurrentPage('home')">
+            <img
+                src="./docs/assets/images/logo_nobg.png"
+                alt="NeuroDataHub Logo"
+                width="40"
+                height="42"
+                style="vertical-align: middle; margin-right: 0.5em;"
+            >
             NeuroDataHub
         </a>
-        <!-- Navigation Menu (Currently Disabled)
-        <nav class="clarity-nav">
-            <ul>
-                <li><a href="#" class="clarity-link">Home</a></li>
-                <li><a href="#" class="clarity-link">Datasets</a></li>
-                <li><a href="#" class="clarity-link">Publications</a></li>
-                <li><a href="#" class="clarity-link">Contact</a></li>
-            </ul>
-        </nav>
-        -->
     </header>
 
     <!-- Main Content Container -->
     <main class="main-content" :class="{ 'sidebar-open': sidebarOpen }">
-        
+
         <!-- Home Page -->
         <div v-show="currentPage === 'home'" class="page-content">
-        <!-- Under-construction notice -->
-        <aside class="construction-banner" role="status">
-            <i class="fas fa-hard-hat" aria-hidden="true"></i>
-            <p>
-                <strong>This website is undergoing major changes.</strong>
-                For now, please use the stable version at
-                <a href="https://neurodatahub.github.io/" rel="noopener">neurodatahub.github.io</a>.
-            </p>
-            <a class="construction-banner__btn" href="https://neurodatahub.github.io/" rel="noopener">Go to stable site &rarr;</a>
-        </aside>
+            <!-- Under-construction notice -->
+            <aside class="construction-banner" role="status">
+                <i class="fas fa-hard-hat" aria-hidden="true"></i>
+                <p>
+                    <strong>This website is undergoing major changes.</strong>
+                    For now, please use the stable version at
+                    <a href="https://neurodatahub.github.io/" rel="noopener">neurodatahub.github.io</a>.
+                </p>
+                <a class="construction-banner__btn" href="https://neurodatahub.github.io/" rel="noopener">Go to stable site &rarr;</a>
+            </aside>
 
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-grid">
-                <div class="hero-text">
-                    <img class="hide-on-mobile" src="./docs/assets/images/logo_nobg.png" alt="NeuroDataHub - Neuroimaging Datasets Platform Logo" width="120" height="125" style="vertical-align: middle; margin-right: 0.5em;">
-                    <h1 class="hide-on-mobile" style="display: inline; vertical-align: middle;">NeuroDataHub</h1>
-                    <!-- SEO Keywords (hidden but crawlable) -->
-                    <span style="position: absolute; left: -9999px; font-size: 0; color: transparent;">Neuroimaging Datasets Brain Imaging Research Platform</span>
-                    <!-- Alternative description (currently disabled)
-                    <p style="margin: 1rem auto 0 auto;">
-                        An open-access platform to explore, compare, and analyze neuroimaging datasets.
-                        Built for researchers, clinicians, and students in neuroscience and AI.
-                    </p>
-                    -->
-                    <p style="margin: 1rem auto 0 auto;"> <strong>NeuroDataHub (version 2)</strong> is the leading open-access neuroimaging datasets platform designed to help researchers, clinicians, and students explore, compare, and analyze brain imaging data with ease. This comprehensive brain imaging research hub brings together an extensive collection of <strong>50+ carefully curated public neuroimaging datasets</strong>, containing over <strong>50,000 brain scans</strong> from multiple modalities including MRI, fMRI, DWI, EEG, and PET.</p>
-                    <!-- <p style="margin: 1rem auto 0 auto;"> Each neuroimaging dataset is accompanied by detailed metadata, accessibility information, and research applications spanning from <strong>brain age prediction and neurological disease classification</strong> to network analysis and AI-driven neuroscience research.</p>  -->
-                    <p style="margin: 1rem auto 0 auto;"> Find the perfect brain imaging datasets for your neuroscience research project and <strong>accelerate your neuroimaging studies</strong> with our comprehensive dataset collection. Now explore the <strong>NeuroDataHub CLI</strong> for seamless dataset downloads directly from your terminal.</p>
-                    
-                    <!-- CLI Installation Section -->
-                    <div class="cli-hero-section" style="margin: 2rem auto 0 auto; padding: 1.5rem; background: linear-gradient(135deg, #f8f9fa, #e9ecef); border: 1px solid #dee2e6; border-radius: 12px; max-width: 500px; text-align: center;">
-                        <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-bottom: 1rem;">
-                            <i class="fas fa-terminal" style="color: #4CAF50; font-size: 1.2em;"></i>
-                            <h4 style="margin: 0; color: #333;">NeuroDataHub CLI</h4>
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <img class="hide-on-mobile" src="./docs/assets/images/logo_nobg.png" alt="NeuroDataHub - Neuroimaging Datasets Platform Logo" width="120" height="125" style="vertical-align: middle; margin-right: 0.5em;">
+                        <h1 class="hide-on-mobile" style="display: inline; vertical-align: middle;">NeuroDataHub</h1>
+                        <span style="position: absolute; left: -9999px; font-size: 0; color: transparent;">Neuroimaging Datasets Brain Imaging Research Platform</span>
+
+                        <p style="margin: 1rem auto 0 auto;"><strong>NeuroDataHub (version 2)</strong> is the leading open-access neuroimaging datasets platform designed to help researchers, clinicians, and students explore, compare, and analyze brain imaging data with ease. This comprehensive brain imaging research hub brings together an extensive collection of <strong>50+ carefully curated public neuroimaging datasets</strong>, containing over <strong>50,000 brain scans</strong> from multiple modalities including MRI, fMRI, DWI, EEG, and PET.</p>
+                        <p style="margin: 1rem auto 0 auto;">Find the perfect brain imaging datasets for your neuroscience research project and <strong>accelerate your neuroimaging studies</strong> with our comprehensive dataset collection. Now explore the <strong>NeuroDataHub CLI</strong> for seamless dataset downloads directly from your terminal.</p>
+
+                        <!-- CLI Installation Callout -->
+                        <div class="cli-hero-section" style="margin: 2rem auto 0 auto; padding: 1.5rem; background: linear-gradient(135deg, #f8f9fa, #e9ecef); border: 1px solid #dee2e6; border-radius: 12px; max-width: 500px; text-align: center;">
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-bottom: 1rem;">
+                                <i class="fas fa-terminal" style="color: #4CAF50; font-size: 1.2em;"></i>
+                                <h4 style="margin: 0; color: #333;">NeuroDataHub CLI</h4>
+                            </div>
+                            <div style="background: #2d3748; color: #e2e8f0; padding: 0.8rem; border-radius: 6px; font-family: 'Courier New', monospace; font-size: 0.9em; margin-bottom: 1rem; border: 1px solid #4a5568;">
+                                <code>pip install neurodatahub-cli</code>
+                            </div>
+                            <button
+                                @click="setCurrentPage('neurodatahub-cli')"
+                                style="background: #4CAF50; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: background-color 0.3s ease;"
+                                @mouseover="$event.target.style.backgroundColor='#45a049'"
+                                @mouseout="$event.target.style.backgroundColor='#4CAF50'"
+                            >
+                                <i class="fas fa-info-circle"></i> Know More
+                            </button>
                         </div>
-                        <div style="background: #2d3748; color: #e2e8f0; padding: 0.8rem; border-radius: 6px; font-family: 'Courier New', monospace; font-size: 0.9em; margin-bottom: 1rem; border: 1px solid #4a5568;">
-                            <code>pip install neurodatahub-cli</code>
-                        </div>
-                        <button 
-                            @click="setCurrentPage('neurodatahub-cli')"
-                            style="background: #4CAF50; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: background-color 0.3s ease;"
-                            @mouseover="event.target.style.backgroundColor='#45a049'"
-                            @mouseout="event.target.style.backgroundColor='#4CAF50'"
+                    </div>
+
+                    <!-- Static hero visual placeholder (replaces removed 3D WebGL brain) -->
+                    <div class="hero-placeholder hide-on-mobile">
+                        <img
+                            src="./docs/assets/images/brain_hero.png"
+                            alt="NeuroDataHub brain imaging preview"
+                            loading="lazy"
                         >
-                            <i class="fas fa-info-circle"></i> Know More
-                        </button>
-                    </div>
-
-                </div>
-                <!-- Animated brain with research findings, filled in by docs/js/hero-brain.js -->
-                <div class="hero-brain hide-on-mobile" ref="heroBrain"></div>
-            </div>
-        </section>
-
-        <!-- Introduction Cards Section (Desktop Only) -->
-        <section 
-            class="intro-cards hide-on-mobile"
-            style="background: #e9e4e4;" 
-            v-if="window.innerWidth > 768">
-        <div class="container grid-3" style="max-width: 1600px; margin: auto; padding: 2rem 1rem;">
-            <div class="card">
-                <h3>🧠 Explore Brain Datasets</h3>
-                <p>
-                    Access <strong>50+ open neuroimaging datasets</strong> covering over <strong>50,000 brain scans</strong>, including structural MRI, functional MRI, and diffusion imaging. Quickly compare datasets, understand their formats, and discover how to use them in real research.
-                </p>
-            </div>
-            <div class="card">
-                <h3>👨‍🔬 For Research & Learning</h3>
-                <p>
-                    Built for <strong>students, clinicians, and researchers</strong>, this platform offers a beginner-friendly guide to each dataset along with ideas for machine learning, neuroscience, and medical imaging applications — no clutter, just insight.
-                </p>
-            </div>
-            <div class="card">
-                <h3>📊 Stats, Scans & Links</h3>
-                <p>
-                    Get insghts of <strong>key statistics</strong> (like scan counts, modalities, age ranges), and papers using each dataset. Save hours of search time — everything you need is neatly organized in one place.
-                </p>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Dataset Viewer Section -->
-    <section class="container main dataset-viewer-section" style="max-width: 1600px; margin: auto; padding: 2rem 1rem;">
-        <div class="section-header">
-            <h2>🧬 Available Datasets</h2>
-            <!-- SEO Keywords (hidden but crawlable) -->
-            <span style="position: absolute; left: -9999px; font-size: 0; color: transparent;">Neuroimaging Datasets Collection 50+ Brain Imaging Research Datasets</span>
-            <p class="section-subtitle">Explore our curated collection of neuroimaging datasets with advanced filtering options</p>
-        </div>
-        
-        <div class="modern-filters">
-            <div class="filter-container">
-                <div class="filter-group">
-                    <label for="searchInput" class="filter-label">
-                        <i class="fas fa-search"></i>
-                        Search Datasets
-                    </label>
-                    <div class="input-wrapper">
-                        <input 
-                            type="text" 
-                            id="searchInput"
-                            v-model="searchQuery" 
-                            placeholder="Search by name, description..." 
-                            class="modern-input"
-                        />
-                        <div class="input-icon">
-                            <i class="fas fa-search"></i>
-                        </div>
+                        <p class="hero-placeholder__caption">
+                            Curated catalog of 50+ public neuroimaging cohorts across MRI, fMRI, DWI, EEG, and PET.
+                        </p>
                     </div>
                 </div>
+            </section>
 
-                <div class="filter-group">
-                    <label for="pathologyFilter" class="filter-label">
-                        <i class="fas fa-filter"></i>
-                        Pathology
-                    </label>
-                    <div class="select-wrapper">
-                        <select v-model="selectedPathology" id="pathologyFilter" class="modern-select">
-                            <option value="">All Pathologies</option>
-                            <option value="AD">Alzheimer's Disease</option>
-                            <option value="Autism">Autism Spectrum</option>
-                            <option value="Shiz">Schizophrenia</option>
-                            <option value="HC">Healthy Controls</option>
-                            <option value="Others">Other Conditions</option>
-                        </select>
-                        <div class="select-icon">
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="filter-group age-filter">
-                    <label class="filter-label">
-                        <i class="fas fa-calendar-alt"></i>
-                        Age Range
-                    </label>
-                    <div class="age-slider-container">
-                        <div class="age-values">
-                            <span class="age-value">{{ ageRange[0] }} years</span>
-                            <span class="age-separator">—</span>
-                            <span class="age-value">{{ ageRange[1] }} years</span>
-                        </div>
-                        <div id="slider-age" ref="ageSlider" class="modern-slider"></div>
-                    </div>
-                </div>
-
-                <div class="filter-actions">
-                    <button 
-                        @click="toggleView"
-                        class="view-toggle-btn"
-                        :class="{ 'grid-active': isGridView, 'table-active': !isGridView }"
-                        title="Switch between grid and table view"
-                    >
-                        <i :class="isGridView ? 'fas fa-table' : 'fas fa-th-large'"></i>
-                        <span>{{ isGridView ? 'Table' : 'Grid' }} View</span>
-                    </button>
-                    
-                    <button 
-                        @click="resetFilters" 
-                        class="reset-btn"
-                        title="Reset all filters"
-                        v-show="searchQuery || selectedPathology || ageRange[0] !== 0 || ageRange[1] !== 105"
-                    >
-                        <i class="fas fa-undo"></i>
-                        Reset
-                    </button>
-                </div>
-            </div>
-
-            <div class="filter-summary" v-show="filteredDatasets.length !== datasets.length">
-                <span class="results-count">
-                    {{ filteredDatasets.length }} of {{ datasets.length }} datasets match your criteria
-                </span>
-            </div>
-        </div>
-
-        <!-- Loading States (Currently Disabled)
-        <div v-if="isLoading" style="text-align: center; padding: 3rem; font-size: 1.2em; color: #555;">
-            <i class="fas fa-spinner fa-spin"></i> Loading datasets...
-        </div>
-        <div v-else-if="errorLoading" style="text-align: center; padding: 3rem; color: #d9534f; border: 1px solid #d9534f; border-radius: 4px; background-color: #f2dede;">
-            <i class="fas fa-exclamation-triangle"></i> {{ errorLoading }}
-        </div>
-        <div v-else-if="filteredDatasets.length === 0" style="text-align: center; padding: 3rem; font-size: 1.1em; color: #777;">
-            <i class="fas fa-search"></i> No datasets match the current filters.
-        </div>
-        -->
-
-        <div v-if="isGridView" class="dataset-grid">
-            <div
-                v-for="dataset in filteredDatasets"
-                :key="dataset.name"
-                class="dataset-card"
-                @mouseenter="toggleHover(dataset, true)"
-                @mouseleave="toggleHover(dataset, false)"
+            <!-- Introduction Cards Section (Desktop Only; dynamically reacts to resize) -->
+            <section
+                class="intro-cards hide-on-mobile"
+                style="background: #e9e4e4;"
+                v-if="windowWidth > 768"
             >
-                <div style="width: 100%; height: 140px; display: flex; align-items: center; justify-content: center; border-radius: 8px; overflow: hidden; margin-bottom: 0.5em;">
-                    <img 
-                        :src="`./docs/assets/images/${dataset.name}.png`" 
-                        :alt="dataset.name" 
-                        @error="$event.target.src='./docs/assets/images/indi.png'" 
-                        style="max-width: 100%; max-height: 100%; object-fit: contain;" 
-                    />
+                <div class="container grid-3" style="max-width: 1600px; margin: auto; padding: 2rem 1rem;">
+                    <div class="card">
+                        <h3>🧠 Explore Brain Datasets</h3>
+                        <p>
+                            Access <strong>50+ open neuroimaging datasets</strong> covering over <strong>50,000 brain scans</strong>, including structural MRI, functional MRI, and diffusion imaging. Quickly compare datasets, understand their formats, and discover how to use them in real research.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3>👨‍🔬 For Research &amp; Learning</h3>
+                        <p>
+                            Built for <strong>students, clinicians, and researchers</strong>, this platform offers a beginner-friendly guide to each dataset along with ideas for machine learning, neuroscience, and medical imaging applications — no clutter, just insight.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3>📊 Stats, Scans &amp; Links</h3>
+                        <p>
+                            Get insights on <strong>key statistics</strong> (like scan counts, modalities, age ranges), and papers using each dataset. Save hours of search time — everything you need is neatly organized in one place.
+                        </p>
+                    </div>
                 </div>
-                <h3>{{ dataset.name }}</h3>
-                <p>{{ dataset.subjects }} subjects, {{ dataset.scans }} scans</p>
-                <div class="tags">
-                    <span class="tag">PATHOLOGY: {{ dataset.pathology }}</span>
-                    <span class="tag" style="margin-top: 0.5em;">Age: {{ dataset.minAge }} -- {{ dataset.maxAge }} Years</span>
-                </div>
-                <button 
-                    @click="viewDetails(dataset)" 
-                    style="background-color: #4CAF50; color: white; border: none; padding: 10px 20px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; margin-top: 10px; border-radius: 5px; cursor: pointer;  transition: background-color 0.3s ease;"
-                    @mouseover="event.target.style.backgroundColor='#45a049'"
-                    @mouseout="event.target.style.backgroundColor='#4CAF50'"
-                > More Info
-                </button>
-            </div>
-        </div>
+            </section>
 
-        <div v-else class="dataset-table-container">
-            <div style="display: flex; justify-content: center;">
-                <table class="dataset-table" >
-                    <thead>
-                        <tr>
-                            <th style="text-align: center;">Name</th>
-                            <th style="text-align: center;">Subjects</th>
-                            <th style="text-align: center;">Scans</th>
-                            <th style="text-align: center;">Pathology</th>
-                            <th style="text-align: center;">Age Range</th>
-                            <th style="text-align: center;">More Info</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr v-for="dataset in filteredDatasets" :key="dataset.name">
-                            <td style="text-align: center;">
-                                <img 
-                                    :src="`./docs/assets/images/${dataset.name}.png`" 
-                                    :alt="dataset.name" 
-                                    @error="$event.target.src='./docs/assets/images/indi.png'" 
-                                    style="width: 40px; height: 40px; object-fit: contain; vertical-align: middle; margin-right: 0.5em;" 
+            <!-- Dataset Viewer Section -->
+            <section class="container main dataset-viewer-section" style="max-width: 1600px; margin: auto; padding: 2rem 1rem;">
+                <div class="section-header">
+                    <h2>🧬 Available Datasets</h2>
+                    <span style="position: absolute; left: -9999px; font-size: 0; color: transparent;">Neuroimaging Datasets Collection 50+ Brain Imaging Research Datasets</span>
+                    <p class="section-subtitle">Explore our curated collection of neuroimaging datasets with advanced filtering options</p>
+                </div>
+
+                <!-- Filter Bar -->
+                <div class="modern-filters">
+                    <div class="filter-container">
+                        <div class="filter-group">
+                            <label for="searchInput" class="filter-label">
+                                <i class="fas fa-search"></i>
+                                Search Datasets
+                            </label>
+                            <div class="input-wrapper">
+                                <input
+                                    type="text"
+                                    id="searchInput"
+                                    v-model="searchQuery"
+                                    placeholder="Search by name, description..."
+                                    class="modern-input"
                                 />
-                                {{ dataset.name }}
-                            </td>
-                            <td style="text-align: center;">{{ dataset.subjects }}</td>
-                            <td style="text-align: center;">{{ dataset.scans }}</td>
-                            <td style="text-align: center;">{{ dataset.pathology }}</td>
-                            <td style="text-align: center;">{{ dataset.minAge }} – {{ dataset.maxAge }}</td>
-                            <td style="text-align: center;">
-                                <button 
-                                    @click="viewDetails(dataset)" 
-                                    style="background-color: #4CAF50; color: white; border: none; padding: 6px 14px; border-radius: 5px; cursor: pointer; font-size: 14px;transition: background-color 0.3s ease;"
-                                    @mouseover="event.target.style.backgroundColor='#45a049'"
-                                    @mouseout="event.target.style.backgroundColor='#4CAF50'"
-                                >More Info</button>
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-
-        <!-- Dataset Details Modal -->
-        <div v-if="showModal" class="modal-overlay" @click.self="closeModal">
-            <div class="modal">
-                <!-- Modal Header: Title and Thumbnail -->
-                <div class="modal-header" style="display: flex; align-items: flex-start; justify-content: space-between; position: relative;">
-                    <h3 style="margin: 0; flex: 1;">{{ selectedDataset.name }}</h3>
-                    <img
-                        :src="`./docs/assets/images/${selectedDataset.name}.png`"
-                        :alt="selectedDataset.name"
-                        @error="$event.target.src='./docs/assets/images/indi.png'"
-                        class="top-right-thumb"
-                        style="width: 80px; height: 80px; object-fit: contain; border-radius: 8px; margin-left: 5rem;"
-                    />
-                    <button 
-                        @click="closeModal" 
-                        class="close-button" 
-                        style="position: absolute;top: -4rem;right: -2.3rem;background: transparent;border: none;font-size: 2rem;color: #888;cursor: pointer;z-index: 2;"
-                        aria-label="Close"
-                        title="Close"
-                    >&times;</button>
-                </div>
-                <!-- Action Buttons and Modality Icons -->
-                <div class="modal-buttons">
-                    <a v-if="selectedDataset.publication" :href="selectedDataset.publication" target="_blank" class="action-button">
-                    <i class="fas fa-link"></i> Publication
-                    </a>
-                    <a :href="selectedDataset.link" target="_blank" class="action-button">
-                    <i class="fas fa-globe"></i> Website
-                    </a>
-                <div style="display: flex; gap: 0.7rem; align-items: center; margin-top: 0.5rem;">
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.anat === 1"
-                            src="./docs/assets/images/logos/anat.png"
-                            alt="Anatomical MRI"
-                            title="Anatomical MRI"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'Anatomical MRI'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'Anatomical MRI'"
-                            class="modality-tooltip"
-                        >Anatomical MRI</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.rs_fmri === 1"
-                            src="./docs/assets/images/logos/rs_fmri.png"
-                            alt="Resting-state fMRI"
-                            title="Resting-state fMRI"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'Resting-state fMRI'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'Resting-state fMRI'"
-                            class="modality-tooltip"
-                        >Resting-state fMRI</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.t_fmri === 1"
-                            src="./docs/assets/images/logos/t_fmri.png"
-                            alt="Task fMRI"
-                            title="Task fMRI"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'Task fMRI'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'Task fMRI'"
-                            class="modality-tooltip"
-                        >Task fMRI</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.dwi === 1"
-                            src="./docs/assets/images/logos/dwi.png"
-                            alt="Diffusion MRI"
-                            title="Diffusion MRI"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'Diffusion MRI'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'Diffusion MRI'"
-                            class="modality-tooltip"
-                        >Diffusion MRI</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.eeg === 1"
-                            src="./docs/assets/images/logos/eeg.png"
-                            alt="EEG"
-                            title="EEG"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'EEG'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'EEG'"
-                            class="modality-tooltip"
-                        >EEG</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.pet === 1"
-                            src="./docs/assets/images/logos/pet.png"
-                            alt="PET"
-                            title="PET"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'PET'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'PET'"
-                            class="modality-tooltip"
-                        >PET</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.cognitive === 1"
-                            src="./docs/assets/images/logos/cognitive.png"
-                            alt="Cognitive"
-                            title="Cognitive"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'Cognitive'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'Cognitive'"
-                            class="modality-tooltip"
-                        >Cognitive</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.behavioural === 1"
-                            src="./docs/assets/images/logos/behavioural.png"
-                            alt="Behavioural"
-                            title="Behavioural"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'Behavioural'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'Behavioural'"
-                            class="modality-tooltip"
-                        >Behavioural</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.genetics === 1"
-                            src="./docs/assets/images/logos/genetics.png"
-                            alt="Genetics"
-                            title="Genetics"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'Genetics'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'Genetics'"
-                            class="modality-tooltip"
-                        >Genetics</span>
-                    </div>
-                    <div style="position: relative; display: inline-block;">
-                        <img
-                            v-if="selectedDataset.fluid_biomarkers === 1"
-                            src="./docs/assets/images/logos/fluid.png"
-                            alt="Fluid Biomarkers"
-                            title="Fluid Biomarkers"
-                            style="height: 32px; cursor: pointer;"
-                            @mouseenter="hoveredModality = 'Fluid Biomarkers'"
-                            @mouseleave="hoveredModality = null"
-                        />
-                        <span
-                            v-if="hoveredModality === 'Fluid Biomarkers'"
-                            class="modality-tooltip"
-                        >Fluid Biomarkers</span>
-                    </div>
-                </div>
-                
-                <!-- Modal Content: Two Column Layout -->
-                <div class="columns-2">
-                    <!-- Left Column: Dataset Information -->
-                    <div>
-                        <ul>
-                            <li><strong>Abbreviation:</strong> {{ selectedDataset.abbreviation || 'N/A' }}</li>
-                            <li><strong>Description:</strong> <span style="word-wrap: break-word;">{{ selectedDataset.description || 'N/A' }}</span></li>
-                            <li><strong>Goal:</strong> <span style="word-wrap: break-word;">{{ selectedDataset.goal || 'N/A' }}</span></li>
-                            <li><strong>Nationality:</strong> {{ selectedDataset.population || 'N/A' }}</li>
-                            <li><strong>Condition:</strong> {{ selectedDataset.pathology || 'N/A' }}</li>
-                            <li><strong>Subjects:</strong> {{ selectedDataset.subjects || 'N/A' }}</li>
-                            <li><strong>Scans:</strong> {{ selectedDataset.scans || 'N/A' }}</li>
-                            <li>
-                                <strong>Gender:</strong> 
-                                {{ selectedDataset.males || 'N/A' }} males, 
-                                {{ selectedDataset.females || 'N/A' }} females
-                                <span v-if="selectedDataset.genderRatio">({{ selectedDataset.genderRatio }} M/F)</span>
-                            </li>
-                            <li v-if="hasCDRDistribution">
-                                <strong>CDR Distribution:</strong>
-                                <strong>0:</strong> {{ selectedDataset.cdr0_0 || 'N/A' }},
-                                <strong>0.5:</strong> {{ selectedDataset.cdr0_5 || 'N/A' }},
-                                <strong>1:</strong> {{ selectedDataset.cdr1_0 || 'N/A' }},
-                                <strong>2:</strong> {{ selectedDataset.cdr2_0 || 'N/A' }},
-                                <strong>3:</strong> {{ selectedDataset.cdr3_0 || 'N/A' }}
-                            </li>
-                            <li><strong>Race:</strong> {{ selectedDataset.race || 'N/A' }} || <strong>Ethnicity:</strong> {{ selectedDataset.ethnicity || 'N/A' }}</li>
-                            <li><strong>Dataset Type:</strong> {{ selectedDataset.data || 'N/A' }}</li>
-
-                            <li>
-                                <strong>Age Stats:</strong><br>
-                                Mean: {{ selectedDataset.meanAge || 'N/A' }} | Median: {{ selectedDataset.median || 'N/A' }} | Q25: {{ selectedDataset.q25 || 'N/A' }} | Q75: {{ selectedDataset.q75 || 'N/A' }}<br>
-                                Range: 
-                                <span v-if="selectedDataset.ageRange && selectedDataset.ageRange !== 'N/A'">
-                                    {{ selectedDataset.ageRange }}
-                                </span>
-                                <span v-else>
-                                    {{ selectedDataset.minAge || 'N/A' }} – {{ selectedDataset.maxAge || 'N/A' }}
-                                </span>
-                            </li>
-                            <li><strong>Std Dev (Age):</strong> {{ selectedDataset.stdDev || 'N/A' }}</li>
-                            <li><strong>Number of Sites:</strong> {{ selectedDataset.sites || 'N/A' }}</li>
-                            <li><strong>Design:</strong> {{ selectedDataset.design || 'N/A' }}</li>
-                            <li><strong>Platform:</strong> {{ selectedDataset.platform || 'N/A' }}</li>
-                            <li><strong>Tip 1:</strong> {{ selectedDataset.tip1 || 'N/A' }}</li>
-                            <li><strong>Tip 2:</strong> {{ selectedDataset.tip2 || 'N/A' }}</li>
-                        </ul>
-                    </div>
-                    <!-- Right Column: Charts and Visualizations -->
-                    <div class="chart-container">
-                        <div style="text-align: right; margin-bottom: 0.5em;">
-                            <strong>Launch Year:</strong> {{ selectedDataset.launchyear || 'N/A' }}
+                                <div class="input-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                            </div>
                         </div>
-                        
-                        <!-- Age Distribution Chart -->
-                        <h4 style="margin-top: 0; text-align: center;">Age Distribution</h4>
-                        <canvas id="ageChart" width="500" height="320"></canvas>
-                        
-                        <!-- Gender Distribution Chart -->
-                        <h4 style="margin-top: 2rem; text-align: center;">Gender Distribution</h4>
-                        <canvas id="genderChart" width="100" height="100"></canvas>
+
+                        <div class="filter-group">
+                            <label for="pathologyFilter" class="filter-label">
+                                <i class="fas fa-filter"></i>
+                                Pathology
+                            </label>
+                            <div class="select-wrapper">
+                                <select v-model="selectedPathology" id="pathologyFilter" class="modern-select">
+                                    <option value="">All Pathologies</option>
+                                    <option value="AD">Alzheimer's Disease</option>
+                                    <option value="Autism">Autism Spectrum</option>
+                                    <option value="Shiz">Schizophrenia</option>
+                                    <option value="HC">Healthy Controls</option>
+                                    <option value="Others">Other Conditions</option>
+                                </select>
+                                <div class="select-icon">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="filter-group age-filter">
+                            <label class="filter-label">
+                                <i class="fas fa-calendar-alt"></i>
+                                Age Range
+                            </label>
+                            <div class="age-slider-container">
+                                <div class="age-values">
+                                    <span class="age-value">{{ ageRange[0] }} years</span>
+                                    <span class="age-separator">—</span>
+                                    <span class="age-value">{{ ageRange[1] }} years</span>
+                                </div>
+                                <div id="slider-age" ref="ageSlider" class="modern-slider"></div>
+                            </div>
+                        </div>
+
+                        <div class="filter-actions">
+                            <button
+                                @click="toggleView"
+                                class="view-toggle-btn"
+                                :class="{ 'grid-active': isGridView, 'table-active': !isGridView }"
+                                title="Switch between grid and table view"
+                            >
+                                <i :class="isGridView ? 'fas fa-table' : 'fas fa-th-large'"></i>
+                                <span>{{ isGridView ? 'Table' : 'Grid' }} View</span>
+                            </button>
+
+                            <button
+                                @click="resetFilters"
+                                class="reset-btn"
+                                title="Reset all filters"
+                                v-show="searchQuery || selectedPathology || ageRange[0] !== 0 || ageRange[1] !== 105"
+                            >
+                                <i class="fas fa-undo"></i>
+                                Reset
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="filter-summary" v-show="filteredDatasets.length !== datasets.length">
+                        <span class="results-count">
+                            {{ filteredDatasets.length }} of {{ datasets.length }} datasets match your criteria
+                        </span>
                     </div>
                 </div>
-                <div style="margin-top: 2rem; display: flex; gap: 1.5rem;">
+
+                <!-- Grid View -->
+                <div v-if="isGridView" class="dataset-grid">
                     <div
-                        v-for="(pub, idx) in publicationCards"
-                        :key="idx"
-                        class="explainable-publication-card"
-                        @mouseenter="hoveredPubIdx = idx"
-                        @mouseleave="hoveredPubIdx = null"
+                        v-for="dataset in filteredDatasets"
+                        :key="dataset.name"
+                        class="dataset-card"
+                        @mouseenter="toggleHover(dataset, true)"
+                        @mouseleave="toggleHover(dataset, false)"
                     >
-                        <a
-                        :href="pub.link"
-                        target="_blank"
-                        :class="{ active: hoveredPubIdx === idx }"
-                        >
-                        <i class="fas fa-link"></i>
-                        <div style="flex: 1; position: relative;">
-                            <div
-                            :class="['pub-title', { active: hoveredPubIdx === idx }]"
-                            >
-                            {{ pub.title }}
-                            </div>
-                            <transition name="fade-expand">
-                            <div
-                                v-if="hoveredPubIdx === idx && pub.description && pub.description !== 'N/A'"
-                                class="pub-description"
-                            >
-                                {{ pub.description }}
-                            </div>
-                            </transition>
+                        <div style="width: 100%; height: 140px; display: flex; align-items: center; justify-content: center; border-radius: 8px; overflow: hidden; margin-bottom: 0.5em;">
+                            <img
+                                :src="`./docs/assets/images/${dataset.name}.png`"
+                                :alt="dataset.name"
+                                @error="$event.target.src='./docs/assets/images/indi.png'"
+                                style="max-width: 100%; max-height: 100%; object-fit: contain;"
+                            />
                         </div>
-                        </a>
+                        <h3>{{ dataset.name }}</h3>
+                        <p>{{ dataset.subjects }} subjects, {{ dataset.scans }} scans</p>
+                        <div class="tags">
+                            <span class="tag">PATHOLOGY: {{ dataset.pathology }}</span>
+                            <span class="tag" style="margin-top: 0.5em;">Age: {{ dataset.minAge }} -- {{ dataset.maxAge }} Years</span>
+                        </div>
+                        <button
+                            @click="viewDetails(dataset)"
+                            style="background-color: #4CAF50; color: white; border: none; padding: 10px 20px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; margin-top: 10px; border-radius: 5px; cursor: pointer; transition: background-color 0.3s ease;"
+                            @mouseover="$event.target.style.backgroundColor='#45a049'"
+                            @mouseout="$event.target.style.backgroundColor='#4CAF50'"
+                        >More Info</button>
                     </div>
                 </div>
-                <div>
-                    <button @click="closeModal" class="close-button">Close</button>
-                </div>
-            </div>
-        </div>
-        </section>
-        </div>
-        <!-- End Home Page -->
 
-        <!-- Dataset Helper Page -->
-        <div v-show="currentPage === 'dataset-helper'" class="page-content">
-            <div class="page-header">
-                <h1><i class="fas fa-compass"></i> Dataset Selection Helper</h1>
-                <p>Find the perfect dataset for your research needs based on pathology, accessibility, and quality criteria.</p>
-            </div>
-            
-            <div class="dataset-helper-content">
-                <div v-if="!datasetRecommendations || datasetRecommendations.length === 0" class="loading-state">
-                    <i class="fas fa-spinner fa-spin"></i> Loading dataset recommendations...
-                </div>
-                
-                <div v-else class="recommendations-table">
-                    <div class="table-controls">
-                        <input 
-                            type="text" 
-                            v-model="helperSearchQuery" 
-                            placeholder="Search by pathology, dataset, or reason..."
-                            class="search-input"
-                        >
-                    </div>
-                    
-                    <div class="table-container">
-                        <table class="helper-table">
+                <!-- Table View -->
+                <div v-else class="dataset-table-container">
+                    <div style="display: flex; justify-content: center;">
+                        <table class="dataset-table">
                             <thead>
                                 <tr>
-                                    <th class="pathology-header">Pathology/Component</th>
-                                    <th class="dataset-header">Dataset</th>
-                                    <th class="benefits-header">Key Benefits</th>
-                                    <th class="cautions-header">Cautions</th>
+                                    <th style="text-align: center;">Name</th>
+                                    <th style="text-align: center;">Subjects</th>
+                                    <th style="text-align: center;">Scans</th>
+                                    <th style="text-align: center;">Pathology</th>
+                                    <th style="text-align: center;">Age Range</th>
+                                    <th style="text-align: center;">More Info</th>
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr v-for="rec in filteredRecommendations" :key="rec.dataset">
-                                    <td class="pathology-cell">
-                                        <span class="pathology-tag">{{ rec.pathology }}</span>
+                                <tr v-for="dataset in filteredDatasets" :key="dataset.name">
+                                    <td style="text-align: center;">
+                                        <img
+                                            :src="`./docs/assets/images/${dataset.name}.png`"
+                                            :alt="dataset.name"
+                                            @error="$event.target.src='./docs/assets/images/indi.png'"
+                                            style="width: 40px; height: 40px; object-fit: contain; vertical-align: middle; margin-right: 0.5em;"
+                                        />
+                                        {{ dataset.name }}
                                     </td>
-                                    <td class="dataset-cell">
-                                        <a :href="rec.link" 
-                                           target="_blank" 
-                                           rel="noopener noreferrer"
-                                           class="dataset-link-button">
-                                            {{ rec.dataset }}
-                                        </a>
-                                    </td>
-                                    <td class="reasons-cell">
-                                        <ul class="reason-list">
-                                            <li>{{ rec.reason1 }}</li>
-                                            <li>{{ rec.reason2 }}</li>
-                                            <li>{{ rec.reason3 }}</li>
-                                        </ul>
-                                    </td>
-                                    <td class="caution-cell">
-                                        <span class="caution-text">{{ rec.caution }}</span>
+                                    <td style="text-align: center;">{{ dataset.subjects }}</td>
+                                    <td style="text-align: center;">{{ dataset.scans }}</td>
+                                    <td style="text-align: center;">{{ dataset.pathology }}</td>
+                                    <td style="text-align: center;">{{ dataset.minAge }} – {{ dataset.maxAge }}</td>
+                                    <td style="text-align: center;">
+                                        <button
+                                            @click="viewDetails(dataset)"
+                                            style="background-color: #4CAF50; color: white; border: none; padding: 6px 14px; border-radius: 5px; cursor: pointer; font-size: 14px; transition: background-color 0.3s ease;"
+                                            @mouseover="$event.target.style.backgroundColor='#45a049'"
+                                            @mouseout="$event.target.style.backgroundColor='#4CAF50'"
+                                        >More Info</button>
                                     </td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                 </div>
-            </div>
+
+                <!-- Dataset Details Modal Component -->
+                <dataset-modal
+                    :visible="showModal"
+                    :dataset="selectedDataset"
+                    :has-cdr-distribution="hasCDRDistribution"
+                    :publication-cards="publicationCards"
+                    @close="closeModal"
+                ></dataset-modal>
+            </section>
         </div>
 
-        <!-- Dataset Submission Page -->
-        <div v-show="currentPage === 'submit-dataset'" class="page-content">
-            <div class="page-header">
-                <h1><i class="fas fa-plus-circle"></i> Submit a Dataset</h1>
-                <p>Help expand our database by submitting additional neuroimaging datasets for the community.</p>
-            </div>
-            
-            <div class="submission-options">
-                <!-- Option 1: Google Form Embed (Recommended) -->
-                <div class="submission-method">
-                    <div class="method-header">
-                        <h3><i class="fab fa-google"></i> Submit via Google Form</h3>
-                        <span class="badge recommended">Recommended</span>
-                    </div>
-                    <p>Use our Google Form for the best experience. Your submission will be automatically saved and processed.</p>
-                    
-                    <div class="form-embed-container">
-                        <!-- Replace this URL with your actual Google Form embed URL -->
-                        <iframe 
-                            src="https://docs.google.com/forms/d/e/1FAIpQLSctJ25P_Mtfg1TcnTGO7T5nFJGomrXig9Z3XpoAc42pv503iQ/viewform?usp=header" 
-                            width="100%" 
-                            height="1200" 
-                            frameborder="0" 
-                            marginheight="0" 
-                            marginwidth="0"
-                            class="google-form-embed"
-                            title="Dataset Submission Form">
-                            Loading Google Form...
-                        </iframe>
-                    </div>
-                    
-                    <div class="form-instructions">
-                        <h4>Instructions:</h4>
-                        <ol>
-                            <li>Fill out the form above with your dataset information</li>
-                            <li>All required fields must be completed</li>
-                            <li>Click "Submit" at the bottom of the form</li>
-                            <li>You'll receive a confirmation once submitted</li>
-                        </ol>
-                    </div>
-                </div>
-                
-                <!-- Option 2: Alternative Methods -->
-                <div class="submission-alternatives">
-                    <h3><i class="fas fa-envelope"></i> Alternative Submission Methods</h3>
-                    <div class="alt-methods">
-                        <div class="alt-method">
-                            <i class="fas fa-external-link-alt"></i>
-                            <div>
-                                <h4>Open in New Tab</h4>
-                                <p>Prefer to use the form in a separate window?</p>
-                                <a href="https://docs.google.com/forms/d/e/1FAIpQLSctJ25P_Mtfg1TcnTGO7T5nFJGomrXig9Z3XpoAc42pv503iQ/viewform?usp=header" 
-                                   target="_blank" 
-                                   rel="noopener noreferrer" 
-                                   class="btn-secondary">
-                                    <i class="fas fa-external-link-alt"></i> Open Google Form
-                                </a>
-                            </div>
-                        </div>
-                        
-                        <div class="alt-method">
-                            <i class="fab fa-github"></i>
-                            <div>
-                                <h4>GitHub Issues</h4>
-                                <p>Submit via GitHub Issues for transparency and discussion</p>
-                                <a href="https://github.com/blackpearl006/NeuroDataHub/issues/new?assignees=&labels=dataset-submission&template=dataset-submission.md&title=%5BDataset%5D+Your+Dataset+Name" 
-                                   target="_blank" 
-                                   rel="noopener noreferrer" 
-                                   class="btn-secondary">
-                                    <i class="fab fa-github"></i> Create GitHub Issue
-                                </a>
-                            </div>
-                        </div>
-                        
-                        <div class="alt-method">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email Submission</h4>
-                                <p>Send us an email with your dataset details</p>
-                                <a href="mailto:reachninadaithal@gmail.com?subject=Dataset Submission - [Dataset Name]&body=Please include:%0A%0A1. Pathology/Component:%0A2. Dataset Name:%0A3. Dataset Link:%0A4. Three key reasons why this dataset is valuable:%0A5. Important cautions/limitations:%0A6. About the condition/disease:" 
-                                   class="btn-secondary">
-                                    <i class="fas fa-envelope"></i> Send Email
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <!-- Secondary Pages (Modular Vue 2 Components) -->
+        <dataset-helper-page
+            v-show="currentPage === 'dataset-helper'"
+            :recommendations="datasetRecommendations"
+        ></dataset-helper-page>
 
-        <!-- Article Pages -->
-        <div v-show="currentPage === 'article-1'" class="page-content">
-            <div class="page-header">
-                <h1><i class="fas fa-newspaper"></i> Neuroimaging Best Practices</h1>
-                <p>Essential guidelines and methodologies for neuroimaging research.</p>
-            </div>
-            <div class="article-placeholder">
-                <div class="coming-soon">
-                    <i class="fas fa-external-link-alt"></i>
-                    <h3>Coming Soon</h3>
-                    <!-- <p>This article will provide comprehensive guidelines for neuroimaging best practices, including data acquisition, preprocessing, and analysis workflows.</p> -->
-                    <!-- <a href="#" class="external-link" target="_blank">
-                        <i class="fab fa-medium"></i> Read on Medium (Link TBD)
-                    </a> -->
-                </div>
-            </div>
-        </div>
+        <submit-dataset-page
+            v-show="currentPage === 'submit-dataset'"
+        ></submit-dataset-page>
 
-        <div v-show="currentPage === 'article-2'" class="page-content">
-            <div style="width: 100%; height: calc(100vh - 100px); overflow: hidden;">
-                <iframe 
-                    src="docs/ai-neuroscience-article.html" 
-                    style="width: 100%; height: 100%; border: none; background: white;"
-                    title="AI in Neuroscience Article">
-                </iframe>
-            </div>
-        </div>
-
+        <!-- Data Harmonization Article Page -->
         <div v-show="currentPage === 'article-3'" class="page-content">
             <div class="page-header">
                 <h1><i class="fas fa-chart-line"></i> Data Harmonization Guide</h1>
@@ -1071,635 +592,43 @@
             <div class="article-placeholder">
                 <div class="coming-soon">
                     <i class="fas fa-external-link-alt"></i>
-                    <!-- <h3>Coming Soon</h3> -->
                     <p>Learn about techniques and tools for harmonizing neuroimaging data across different sites, scanners, and protocols.</p>
-                    <a href="https://medium.com/@daminininad/multi-site-mri-data-harmonization-67816bfc5596" class="external-link" target="_blank">
+                    <a href="https://medium.com/@daminininad/multi-site-mri-data-harmonization-67816bfc5596" class="external-link" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-medium"></i> Read on Medium
                     </a>
                 </div>
             </div>
         </div>
 
-        <!-- NeuroDataHub CLI Page -->
-        <div v-show="currentPage === 'neurodatahub-cli'" class="page-content">
-            <div class="page-header">
-                <h1><i class="fas fa-terminal"></i> NeuroDataHub CLI</h1>
-                <p>A powerful command-line interface for downloading neuroimaging datasets with ease!</p>
-            </div>
-            
-            <div class="cli-content">
-                <!-- Hero Section -->
-                <div class="cli-hero">
-                    <div class="cli-hero-grid">
-                        <div class="cli-hero-text">
-                            <h2>🚀 Access 30+ Neuroimaging Datasets from Your Terminal</h2>
-                            <p>NeuroDataHub CLI brings the power of our curated dataset collection to your command line. Download popular neuroimaging datasets from INDI, OpenNeuro, ReproBrainChart, and more with simple commands.</p>
-                            
-                            <div class="cli-badges">
-                                <img src="https://img.shields.io/pypi/v/neurodatahub-cli" alt="PyPI version">
-                                <img src="https://img.shields.io/pypi/pyversions/neurodatahub-cli" alt="Python versions">
-                                <img src="https://img.shields.io/pypi/dm/neurodatahub-cli" alt="Downloads">
-                                <img src="https://img.shields.io/github/license/blackpearl006/neurodatahub-cli" alt="License">
-                            </div>
-                        </div>
-                        <div class="cli-hero-demo">
-                            <div class="terminal-window">
-                                <div class="terminal-header">
-                                    <div class="terminal-buttons">
-                                        <span class="button red"></span>
-                                        <span class="button yellow"></span>
-                                        <span class="button green"></span>
-                                    </div>
-                                    <div class="terminal-title">Terminal</div>
-                                </div>
-                                <div class="terminal-body">
-                                    <div class="terminal-line">
-                                        <span class="prompt">$</span> pip install neurodatahub-cli
-                                    </div>
-                                    <div class="terminal-line">
-                                        <span class="prompt">$</span> neurodatahub --list
-                                    </div>
-                                    <div class="terminal-line output">
-                                        📊 Available Datasets (30+)
-                                    </div>
-                                    <div class="terminal-line">
-                                        <span class="prompt">$</span> neurodatahub pull HBN ./data/HBN
-                                    </div>
-                                    <div class="terminal-line output">
-                                        🚀 Downloading HBN dataset...
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <cli-page
+            v-show="currentPage === 'neurodatahub-cli'"
+        ></cli-page>
 
-                <!-- Features Section -->
-                <div class="cli-features">
-                    <h3>✨ Key Features</h3>
-                    <div class="features-grid">
-                        <div class="feature-card">
-                            <div class="feature-icon">🗂️</div>
-                            <h4>30+ Datasets</h4>
-                            <p>Access popular neuroimaging datasets from multiple sources including INDI, OpenNeuro, and ReproBrainChart</p>
-                        </div>
-                        <div class="feature-card">
-                            <div class="feature-icon">🔍</div>
-                            <h4>Smart Search</h4>
-                            <p>Find datasets by name, description, category, or research focus with powerful filtering</p>
-                        </div>
-                        <div class="feature-card">
-                            <div class="feature-icon">🚀</div>
-                            <h4>Multiple Backends</h4>
-                            <p>Supports AWS CLI, aria2c, DataLad, and more for optimal download performance</p>
-                        </div>
-                        <div class="feature-card">
-                            <div class="feature-icon">🔐</div>
-                            <h4>Authentication Support</h4>
-                            <p>Handles various authentication workflows including interactive IDA-LONI processes</p>
-                        </div>
-                        <div class="feature-card">
-                            <div class="feature-icon">📊</div>
-                            <h4>Rich UI</h4>
-                            <p>Beautiful tables, progress bars, and interactive prompts for enhanced user experience</p>
-                        </div>
-                        <div class="feature-card">
-                            <div class="feature-icon">⚡</div>
-                            <h4>Resume Support</h4>
-                            <p>Interrupted downloads can be resumed, saving time and bandwidth</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Installation Section -->
-                <div class="cli-installation">
-                    <h3>🔧 Quick Installation</h3>
-                    <div class="install-methods">
-                        <div class="install-method">
-                            <h4><i class="fab fa-python"></i> Via pip</h4>
-                            <div class="code-block">
-                                <code>pip install neurodatahub-cli</code>
-                                <button class="copy-btn" onclick="copyToClipboard('pip install neurodatahub-cli')" title="Copy to clipboard">
-                                    <i class="fas fa-copy"></i>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="install-method">
-                            <h4><i class="fas fa-cube"></i> Via conda (coming soon)</h4>
-                            <div class="code-block">
-                                <code># conda install -c conda-forge neurodatahub-cli</code>
-                                <button class="copy-btn" onclick="copyToClipboard('# conda install -c conda-forge neurodatahub-cli')" title="Copy to clipboard" disabled style="opacity: 0.5; cursor: not-allowed;">
-                                    <i class="fas fa-copy"></i>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Usage Examples Section -->
-                <div class="cli-usage">
-                    <h3>💻 Common Commands</h3>
-                    <div class="usage-examples">
-                        <div class="usage-category">
-                            <h4>📋 List & Search</h4>
-                            <div class="command-list">
-                                <div class="command-item">
-                                    <div class="code-block">
-                                        <code>neurodatahub --list</code>
-                                        <button class="copy-btn" onclick="copyToClipboard('neurodatahub --list')" title="Copy to clipboard">
-                                            <i class="fas fa-copy"></i>
-                                        </button>
-                                    </div>
-                                    <span class="command-desc">List all available datasets</span>
-                                </div>
-                                <div class="command-item">
-                                    <div class="code-block">
-                                        <code>neurodatahub search "brain development"</code>
-                                        <button class="copy-btn" onclick="copyToClipboard('neurodatahub search \"brain development\"')" title="Copy to clipboard">
-                                            <i class="fas fa-copy"></i>
-                                        </button>
-                                    </div>
-                                    <span class="command-desc">Search for specific datasets</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="usage-category">
-                            <h4>📥 Download</h4>
-                            <div class="command-list">
-                                <div class="command-item">
-                                    <div class="code-block">
-                                        <code>neurodatahub pull HBN --path ./data/HBN</code>
-                                        <button class="copy-btn" onclick="copyToClipboard('neurodatahub pull HBN --path ./data/HBN')" title="Copy to clipboard">
-                                            <i class="fas fa-copy"></i>
-                                        </button>
-                                    </div>
-                                    <span class="command-desc">Download a dataset to specified path</span>
-                                </div>
-                                <div class="command-item">
-                                    <div class="code-block">
-                                        <code>neurodatahub info HBN</code>
-                                        <button class="copy-btn" onclick="copyToClipboard('neurodatahub info HBN')" title="Copy to clipboard">
-                                            <i class="fas fa-copy"></i>
-                                        </button>
-                                    </div>
-                                    <span class="command-desc">Get detailed dataset information</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="usage-category">
-                            <h4>🔧 System</h4>
-                            <div class="command-list">
-                                <div class="command-item">
-                                    <div class="code-block">
-                                        <code>neurodatahub check</code>
-                                        <button class="copy-btn" onclick="copyToClipboard('neurodatahub check')" title="Copy to clipboard">
-                                            <i class="fas fa-copy"></i>
-                                        </button>
-                                    </div>
-                                    <span class="command-desc">Check system dependencies</span>
-                                </div>
-                                <div class="command-item">
-                                    <div class="code-block">
-                                        <code>neurodatahub --help</code>
-                                        <button class="copy-btn" onclick="copyToClipboard('neurodatahub --help')" title="Copy to clipboard">
-                                            <i class="fas fa-copy"></i>
-                                        </button>
-                                    </div>
-                                    <span class="command-desc">Show help and all available commands</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Dataset Categories -->
-                <div class="cli-categories">
-                    <h3>📂 Supported Dataset Categories</h3>
-                    <div class="categories-grid">
-                        <div class="category-card">
-                            <h4><i class="fas fa-unlock"></i> INDI Datasets</h4>
-                            <p><strong>No Authentication Required</strong></p>
-                            <ul>
-                                <li>HBN - Healthy Brain Network (2TB)</li>
-                                <li>CORR - Consortium for Reliability (500GB)</li>
-                                <li>ADHD200 - ADHD diagnosis (200GB)</li>
-                                <li>NKI - Nathan Kline Institute (800GB)</li>
-                            </ul>
-                        </div>
-                        <div class="category-card">
-                            <h4><i class="fas fa-globe"></i> OpenNeuro</h4>
-                            <p><strong>Open Platform Datasets</strong></p>
-                            <ul>
-                                <li>AOMIC - Amsterdam Open MRI Collection</li>
-                                <li>Pixar - fMRI responses to movie clips</li>
-                                <li>MPI - Max Planck Institute datasets</li>
-                                <li>Dense sampling - High-resolution subjects</li>
-                            </ul>
-                        </div>
-                        <div class="category-card">
-                            <h4><i class="fas fa-database"></i> Independent</h4>
-                            <p><strong>Direct Access Datasets</strong></p>
-                            <ul>
-                                <li>IXI - Imperial College brain MRI (12GB)</li>
-                                <li>OASIS-1/2 - Aging studies</li>
-                                <li>HCP - Human Connectome Project*</li>
-                                <li>CamCAN - Cambridge aging study*</li>
-                            </ul>
-                            <small>* Requires authentication</small>
-                        </div>
-                        <div class="category-card">
-                            <h4><i class="fas fa-lock"></i> IDA-LONI</h4>
-                            <p><strong>Interactive Authentication</strong></p>
-                            <ul>
-                                <li>ADNI - Alzheimer's Disease Initiative</li>
-                                <li>PPMI - Parkinson's Progression Markers</li>
-                                <li>AIBL - Australian Imaging Biomarkers</li>
-                                <li>MCSA - Mayo Clinic Study of Aging</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Links Section -->
-                <div class="cli-links">
-                    <h3>🔗 Resources & Links</h3>
-                    <div class="links-grid">
-                        <a href="https://pypi.org/project/neurodatahub-cli/" target="_blank" class="link-card">
-                            <i class="fab fa-python"></i>
-                            <h4>PyPI Package</h4>
-                            <p>Official Python package repository</p>
-                        </a>
-                        <a href="https://github.com/blackpearl006/neurodatahub-cli" target="_blank" class="link-card">
-                            <i class="fab fa-github"></i>
-                            <h4>Source Code</h4>
-                            <p>GitHub repository and documentation</p>
-                        </a>
-                        <a href="https://github.com/blackpearl006/neurodatahub-cli/issues" target="_blank" class="link-card">
-                            <i class="fas fa-bug"></i>
-                            <h4>Report Issues</h4>
-                            <p>Bug reports and feature requests</p>
-                        </a>
-                        <a href="https://github.com/blackpearl006/neurodatahub-cli/discussions" target="_blank" class="link-card">
-                            <i class="fas fa-comments"></i>
-                            <h4>Discussions</h4>
-                            <p>Community support and questions</p>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Version History Page -->
-        <div v-show="currentPage === 'version-history'" class="page-content">
-            <div class="cli-section">
-                <div class="cli-content">
-                    <div class="cli-header">
-                        <h1><i class="fas fa-code-branch"></i> CLI Version History</h1>
-                        <p class="subtitle">Track the evolution of NeuroDataHub CLI through each release</p>
-                    </div>
-
-                    <!-- Version Timeline -->
-                    <div class="version-timeline">
-
-                        <!-- Version 1.1.0 -->
-                        <div class="version-card" :class="{ expanded: expandedVersion === 'v1.1.0' }">
-                            <div class="version-header" @click="toggleVersion('v1.1.0')">
-                                <div class="version-info">
-                                    <div class="version-badge v110">
-                                        <i class="fas fa-chart-line"></i>
-                                        <span>v1.1.0</span>
-                                    </div>
-                                    <h2>Privacy-First Telemetry & Feedback System</h2>
-                                    <p class="version-date"><i class="far fa-calendar-alt"></i> October 28, 2024</p>
-                                </div>
-                                <div class="expand-icon">
-                                    <i class="fas" :class="expandedVersion === 'v1.1.0' ? 'fa-chevron-up' : 'fa-chevron-down'"></i>
-                                </div>
-                            </div>
-
-                            <div class="version-details" v-show="expandedVersion === 'v1.1.0'">
-                                <div class="version-grid">
-                                    <!-- Key Features -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-star"></i> Key Features</h3>
-                                        <ul class="feature-list">
-                                            <li><i class="fas fa-shield-alt"></i> Privacy-first design: No PII collected</li>
-                                            <li><i class="fas fa-user-check"></i> Opt-in telemetry with clear consent</li>
-                                            <li><i class="fas fa-clock"></i> Scheduled feedback (runs 1, 3, 10, 30, 50, then every 50)</li>
-                                            <li><i class="fas fa-server"></i> Google Apps Script backend with JSON storage</li>
-                                            <li><i class="fas fa-tachometer-alt"></i> Rate limiting: 10 events/min client-side</li>
-                                            <li><i class="fas fa-lock"></i> Cross-platform atomic file operations</li>
-                                        </ul>
-                                    </div>
-
-                                    <!-- New Modules -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-cube"></i> New Modules</h3>
-                                        <div class="module-chips">
-                                            <span class="module-chip"><i class="fas fa-database"></i> state.py</span>
-                                            <span class="module-chip"><i class="fas fa-broadcast-tower"></i> telemetry.py</span>
-                                            <span class="module-chip"><i class="fas fa-comments"></i> feedback.py</span>
-                                        </div>
-                                        <p class="module-desc">Local state management, privacy-first event tracking, and user feedback collection</p>
-                                    </div>
-
-                                    <!-- CLI Enhancements -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-terminal"></i> CLI Enhancements</h3>
-                                        <div class="command-list">
-                                            <code>--note</code> <span>Add notes to download events</span><br>
-                                            <code>--feedback</code> <span>Manually trigger feedback prompt</span><br>
-                                            <code>feedback</code> <span>New subcommand for feedback</span>
-                                        </div>
-                                    </div>
-
-                                    <!-- Tests -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-vial"></i> Testing</h3>
-                                        <div class="stats-badges">
-                                            <span class="stat-badge success"><i class="fas fa-check-circle"></i> 234 tests passing</span>
-                                            <span class="stat-badge info"><i class="fas fa-plus"></i> 56 new unit tests</span>
-                                            <span class="stat-badge primary"><i class="fas fa-code"></i> +6,406 lines</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Version 1.0.3 -->
-                        <div class="version-card" :class="{ expanded: expandedVersion === 'v1.0.3' }">
-                            <div class="version-header" @click="toggleVersion('v1.0.3')">
-                                <div class="version-info">
-                                    <div class="version-badge v103">
-                                        <i class="fas fa-brain"></i>
-                                        <span>v1.0.3</span>
-                                    </div>
-                                    <h2>Brain Atlas Management System</h2>
-                                    <p class="version-date"><i class="far fa-calendar-alt"></i> October 2024</p>
-                                </div>
-                                <div class="expand-icon">
-                                    <i class="fas" :class="expandedVersion === 'v1.0.3' ? 'fa-chevron-up' : 'fa-chevron-down'"></i>
-                                </div>
-                            </div>
-
-                            <div class="version-details" v-show="expandedVersion === 'v1.0.3'">
-                                <div class="version-grid">
-                                    <!-- Atlas Types -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-project-diagram"></i> 10 Brain Atlases</h3>
-                                        <div class="atlas-grid">
-                                            <div class="atlas-type">
-                                                <h4><i class="fas fa-microscope"></i> Anatomical (4)</h4>
-                                                <span class="atlas-chip">AAL90</span>
-                                                <span class="atlas-chip">Destrieux</span>
-                                                <span class="atlas-chip">Destrieux_SCGM</span>
-                                                <span class="atlas-chip">DK82</span>
-                                            </div>
-                                            <div class="atlas-type">
-                                                <h4><i class="fas fa-network-wired"></i> Functional (4)</h4>
-                                                <span class="atlas-chip">Power264</span>
-                                                <span class="atlas-chip">Dosenbach160</span>
-                                                <span class="atlas-chip">Gordon333</span>
-                                                <span class="atlas-chip">Craddock200</span>
-                                            </div>
-                                            <div class="atlas-type">
-                                                <h4><i class="fas fa-layer-group"></i> Multimodal (1)</h4>
-                                                <span class="atlas-chip">HCP_MMP_Glasser_360</span>
-                                            </div>
-                                            <div class="atlas-type">
-                                                <h4><i class="fas fa-sitemap"></i> Connectivity (1)</h4>
-                                                <span class="atlas-chip">Brainnetome</span>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- New Commands -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-terminal"></i> New CLI Commands</h3>
-                                        <div class="command-list">
-                                            <code>neurodatahub atlas list</code><br>
-                                            <code>neurodatahub atlas info &lt;ATLAS_ID&gt;</code><br>
-                                            <code>neurodatahub atlas download &lt;ATLAS_ID&gt;</code><br>
-                                            <code>neurodatahub atlas download-all</code><br>
-                                            <code>neurodatahub atlas types</code>
-                                        </div>
-                                    </div>
-
-                                    <!-- Features -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-tags"></i> Atlas Metadata</h3>
-                                        <ul class="feature-list compact">
-                                            <li><i class="fas fa-hashtag"></i> ROI counts & resolution levels</li>
-                                            <li><i class="fas fa-users"></i> Age range recommendations</li>
-                                            <li><i class="fas fa-book"></i> Reference citations & DOIs</li>
-                                            <li><i class="fas fa-file-csv"></i> CSV format with coordinates</li>
-                                        </ul>
-                                    </div>
-
-                                    <!-- Stats -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-chart-bar"></i> Statistics</h3>
-                                        <div class="stats-badges">
-                                            <span class="stat-badge success"><i class="fas fa-check-circle"></i> 153 tests passing</span>
-                                            <span class="stat-badge info"><i class="fas fa-atlas"></i> 10 atlases included</span>
-                                            <span class="stat-badge primary"><i class="fas fa-file"></i> atlas.py module</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Version 1.0.2 -->
-                        <div class="version-card" :class="{ expanded: expandedVersion === 'v1.0.2' }">
-                            <div class="version-header" @click="toggleVersion('v1.0.2')">
-                                <div class="version-info">
-                                    <div class="version-badge v102">
-                                        <i class="fas fa-folder-open"></i>
-                                        <span>v1.0.2</span>
-                                    </div>
-                                    <h2>Enhanced Metadata Support & Folder Organization</h2>
-                                    <p class="version-date"><i class="far fa-calendar-alt"></i> September 2024</p>
-                                </div>
-                                <div class="expand-icon">
-                                    <i class="fas" :class="expandedVersion === 'v1.0.2' ? 'fa-chevron-up' : 'fa-chevron-down'"></i>
-                                </div>
-                            </div>
-
-                            <div class="version-details" v-show="expandedVersion === 'v1.0.2'">
-                                <div class="version-grid">
-                                    <!-- Major Features -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-star"></i> Major Features</h3>
-                                        <ul class="feature-list">
-                                            <li><i class="fas fa-folder"></i> Organized downloads into anat/ and metadata/</li>
-                                            <li><i class="fas fa-database"></i> Metadata support for 34/39 datasets (87.2%)</li>
-                                            <li><i class="fas fa-download"></i> Automatic BIDS metadata for OpenNeuro</li>
-                                            <li><i class="fas fa-eye"></i> Visual metadata indicators in listings</li>
-                                        </ul>
-                                    </div>
-
-                                    <!-- Dataset Coverage -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-th"></i> Metadata Coverage</h3>
-                                        <div class="metadata-grid">
-                                            <div class="metadata-item">
-                                                <span class="count">11</span>
-                                                <span class="label">OpenNeuro</span>
-                                                <small>AWS S3 BIDS metadata</small>
-                                            </div>
-                                            <div class="metadata-item">
-                                                <span class="count">9</span>
-                                                <span class="label">INDI</span>
-                                                <small>Phenotypic data</small>
-                                            </div>
-                                            <div class="metadata-item">
-                                                <span class="count">6</span>
-                                                <span class="label">IDA-LONI</span>
-                                                <small>CSV metadata</small>
-                                            </div>
-                                            <div class="metadata-item">
-                                                <span class="count">3</span>
-                                                <span class="label">RBC</span>
-                                                <small>DataLad support</small>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Technical -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-cogs"></i> Technical Improvements</h3>
-                                        <ul class="feature-list compact">
-                                            <li><i class="fas fa-code"></i> Enhanced BaseDownloader class</li>
-                                            <li><i class="fas fa-cloud"></i> Updated AwsS3Downloader</li>
-                                            <li><i class="fas fa-database"></i> Enhanced DataladDownloader</li>
-                                            <li><i class="fas fa-book"></i> Comprehensive IDA workflow</li>
-                                        </ul>
-                                    </div>
-
-                                    <!-- Stats -->
-                                    <div class="feature-section">
-                                        <h3><i class="fas fa-chart-pie"></i> Statistics</h3>
-                                        <div class="stats-badges">
-                                            <span class="stat-badge success"><i class="fas fa-check-circle"></i> 58 passing tests</span>
-                                            <span class="stat-badge info"><i class="fas fa-percentage"></i> 76% coverage</span>
-                                            <span class="stat-badge primary"><i class="fas fa-code"></i> +1,153 lines</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <!-- Footer Note -->
-                    <div class="version-footer">
-                        <p><i class="fas fa-info-circle"></i> This is a learning project tracking the development journey of NeuroDataHub CLI</p>
-                        <p>View full changelog on <a href="https://github.com/blackpearl006/neurodatahub-cli/commits/main" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+        <version-history-page
+            v-show="currentPage === 'version-history'"
+        ></version-history-page>
     </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-container">
-        <!-- Left Side -->
-        <div class="footer-left">
-            <p>© 2025 <strong>NeuroDataHub</strong>. Built using the 
-            <a href="https://github.com/lorenmt/clarity-template" target="_blank">Clarity Template</a>.
-            </p>
-            <p>Contact: <a href="mailto:reachninadaithal@gmail.com">reachninadaithal@gmail.com</a></p>
-        </div>
+            <div class="footer-left">
+                <p>© 2025 <strong>NeuroDataHub</strong>. Built using the
+                    <a href="https://github.com/lorenmt/clarity-template" target="_blank" rel="noopener noreferrer">Clarity Template</a>.
+                </p>
+                <p>Contact: <a href="mailto:reachninadaithal@gmail.com">reachninadaithal@gmail.com</a></p>
+            </div>
 
-    
-        <!-- Right Side -->
-        <div class="footer-right">
-            <h4>Cite Us</h4>
-            <a href="https://doi.org/10.5281/zenodo.15687811"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.15687811.svg" alt="DOI"></a>
-            <!-- Citation Formats (Coming Soon)
-            <details>
-                <summary><strong>Vancouver</strong></summary>
-                <p class="citation">
-                    preprint out soon
-                </p>
-            </details>
-            
-            <details>
-                <summary><strong>APA</strong></summary>
-                <p class="citation">
-                    To be updated
-                    Ninad Aithal et al., (2025). <em>NeuroDataHub: Curated Multi-Modal Brain Imaging Repository</em>.
-                </p>
-            </details>
-            
-            <details open>
-                <summary><strong>BibTeX</strong></summary>
-                <pre class="bibtex">
-                    To be updated
-                </pre>
-            </details>
-            -->
-        </div>
+            <div class="footer-right">
+                <h4>Cite Us</h4>
+                <a href="https://doi.org/10.5281/zenodo.15687811"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.15687811.svg" alt="DOI"></a>
+            </div>
         </div>
     </footer>
-  
-    
 </div>
-<script src="docs/js/hero-brain.js" defer></script>
-<script src="docs/js/app.js" defer></script>
 
-<script>
-
-// Copy to clipboard functionality for CLI page
-function copyToClipboard(text) {
-    if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(() => {
-            showCopyFeedback();
-        });
-    } else {
-        // Fallback for older browsers
-        const textArea = document.createElement('textarea');
-        textArea.value = text;
-        textArea.style.position = 'fixed';
-        textArea.style.left = '-999999px';
-        textArea.style.top = '-999999px';
-        document.body.appendChild(textArea);
-        textArea.focus();
-        textArea.select();
-        
-        try {
-            document.execCommand('copy');
-            showCopyFeedback();
-        } catch (err) {
-            console.error('Failed to copy: ', err);
-        } finally {
-            textArea.remove();
-        }
-    }
-}
-
-function showCopyFeedback() {
-    // Find all copy buttons and briefly change their text/style
-    const event = window.event;
-    if (event && event.target) {
-        const button = event.target.closest('.copy-btn');
-        if (button) {
-            const originalIcon = button.innerHTML;
-            button.innerHTML = '<i class="fas fa-check"></i>';
-            button.style.color = '#10b981';
-            
-            setTimeout(() => {
-                button.innerHTML = originalIcon;
-                button.style.color = '';
-            }, 1000);
-        }
-    }
-}
-</script>
+<!-- Root Vue Application Entry Point (Native ES Module) -->
+<script type="module" src="docs/js/app.js"></script>
 <script data-goatcounter="https://neurodatahub.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

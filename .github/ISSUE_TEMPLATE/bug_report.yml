@@ -1,0 +1,31 @@
+name: Bug Report
+description: Report a broken link, incorrect dataset metadata, or web app bug
+title: "[BUG] "
+labels: ["T.0 - Bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug or metadata error clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open NeuroDataHub
+        2. Click on ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser / OS / Viewport (if web UI bug)
+      placeholder: e.g. Firefox 132 on macOS, 1440px desktop or 375px mobile
+    validations:
+      required: false

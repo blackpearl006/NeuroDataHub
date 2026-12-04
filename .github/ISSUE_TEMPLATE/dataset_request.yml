@@ -1,0 +1,76 @@
+name: Dataset Request / Submission
+description: Propose a public neuroimaging dataset to add to NeuroDataHub
+title: "[ENH] Add dataset: <DATASET_NAME>"
+labels: ["T.1 - Enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a neuroimaging dataset!
+        **Reminder**: NeuroDataHub hosts cohort-level metadata only — never attach scans, participant-level data, or restricted DUA files.
+
+  - type: input
+    id: dataset-name
+    attributes:
+      label: Dataset short name (DATASET)
+      placeholder: e.g. AOMIC_ID1000, OASIS4, UKBiobank
+    validations:
+      required: true
+
+  - type: input
+    id: dataset-url
+    attributes:
+      label: Official dataset homepage / repository URL
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: input
+    id: publication-doi
+    attributes:
+      label: Primary publication / DOI
+      placeholder: https://doi.org/...
+    validations:
+      required: false
+
+  - type: input
+    id: dua-url
+    attributes:
+      label: Registration / Data Use Agreement (DUA) portal (if restricted)
+      placeholder: https://... (leave blank if completely open access)
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: modalities
+    attributes:
+      label: Available modalities
+      options:
+        - label: Anatomical MRI (anat)
+        - label: Resting-state fMRI (rs-fMRI)
+        - label: Task fMRI (t-fMRI)
+        - label: Diffusion MRI (dwi)
+        - label: EEG (eeg)
+        - label: PET (pet)
+        - label: Cognitive / Behavioural / Phenotypic
+        - label: Genetics / Fluid Biomarkers
+
+  - type: dropdown
+    id: bids-status
+    attributes:
+      label: Is the dataset distributed in BIDS format?
+      options:
+        - Yes (BIDS-compliant)
+        - Partially / BIDS conversion available
+        - No
+        - Unsure
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Cohort summary & notes
+      description: Subjects, scans, pathology/population, age range, hosting platform, and any practical caveats.
+    validations:
+      required: true

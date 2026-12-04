@@ -1,0 +1,255 @@
+{
+  "DATASET": {
+    "Description": "Unique short identifier for the neuroimaging dataset. Also used to resolve the dataset thumbnail at docs/assets/images/{DATASET}.png (falls back to indi.png, e.g. for FCON1000) and the Sphinx page slug.",
+    "DataType": "string"
+  },
+  "Abbreviation": {
+    "Description": "Full expanded study or consortium name corresponding to the short DATASET identifier.",
+    "DataType": "string"
+  },
+  "Sites": {
+    "Description": "Number of acquisition sites participating in the study, or descriptive count when multi-site counts vary across releases.",
+    "DataType": "integer"
+  },
+  "SUBJECT": {
+    "Description": "Total reported number of unique participants (subjects) included in the dataset release.",
+    "Units": "participants"
+  },
+  "SCANS": {
+    "Description": "Total reported number of imaging sessions or structural/functional scans across all subjects.",
+    "Units": "scans"
+  },
+  "MALES": {
+    "Description": "Reported count of male participants (aggregate cohort-level count only; no subject-level PHI).",
+    "Units": "participants"
+  },
+  "FEMALES": {
+    "Description": "Reported count of female participants (aggregate cohort-level count only; no subject-level PHI).",
+    "Units": "participants"
+  },
+  "MINAGE": {
+    "Description": "Minimum participant age reported in the dataset.",
+    "Units": "years"
+  },
+  "MAXAGE": {
+    "Description": "Maximum participant age reported in the dataset.",
+    "Units": "years"
+  },
+  "MEANAGE": {
+    "Description": "Mean participant age reported in the dataset.",
+    "Units": "years"
+  },
+  "STD": {
+    "Description": "Standard deviation of participant age.",
+    "Units": "years"
+  },
+  "Median": {
+    "Description": "Median participant age.",
+    "Units": "years"
+  },
+  "Q25": {
+    "Description": "25th percentile (first quartile) of participant age.",
+    "Units": "years"
+  },
+  "Q75": {
+    "Description": "75th percentile (third quartile) of participant age.",
+    "Units": "years"
+  },
+  "CDR0_0": {
+    "Description": "Count of participants with Clinical Dementia Rating (CDR) score 0.0 (no dementia).",
+    "Units": "participants"
+  },
+  "CDR0_5": {
+    "Description": "Count of participants with Clinical Dementia Rating (CDR) score 0.5 (questionable/very mild dementia).",
+    "Units": "participants"
+  },
+  "CDR1_0": {
+    "Description": "Count of participants with Clinical Dementia Rating (CDR) score 1.0 (mild dementia).",
+    "Units": "participants"
+  },
+  "CDR2_0": {
+    "Description": "Count of participants with Clinical Dementia Rating (CDR) score 2.0 (moderate dementia).",
+    "Units": "participants"
+  },
+  "CDR3_0": {
+    "Description": "Count of participants with Clinical Dementia Rating (CDR) score 3.0 (severe dementia).",
+    "Units": "participants"
+  },
+  "Race": {
+    "Description": "Summary of reported racial demographic breakdown when published by the upstream dataset.",
+    "DataType": "string"
+  },
+  "Ethnicity": {
+    "Description": "Summary of reported ethnic demographic breakdown when published by the upstream dataset.",
+    "DataType": "string"
+  },
+  "Pathology": {
+    "Description": "Primary clinical condition or cohort focus used for web app filtering.",
+    "Levels": {
+      "AD": "Alzheimer's disease and cognitive aging cohorts",
+      "Autism": "Autism spectrum disorder cohorts",
+      "HC": "Healthy controls / normative lifespan cohorts",
+      "Multiple": "Multiple clinical and/or healthy populations",
+      "Parkinsons": "Parkinson's disease cohorts",
+      "Shiz": "Schizophrenia cohorts"
+    }
+  },
+  "LINK": {
+    "Description": "Canonical upstream dataset homepage or repository URL. Users must review and comply with upstream Data Use Agreements (DUAs) at this link.",
+    "DataType": "url"
+  },
+  "Description": {
+    "Description": "Concise human-readable summary of the study scope and dataset contents.",
+    "DataType": "string"
+  },
+  "Population": {
+    "Description": "Geographic region or country of cohort recruitment.",
+    "DataType": "string"
+  },
+  "Data": {
+    "Description": "High-level summary of data categories included in the release (e.g., neuroimaging MRI, PET, phenotypic, cognitive).",
+    "DataType": "string"
+  },
+  "Design": {
+    "Description": "Study acquisition design.",
+    "Levels": {
+      "Cross-sectional": "Single timepoint per participant",
+      "Longitudinal": "Repeated observations across time",
+      "Test-Retest": "Short-interval repeat scans for reliability assessment"
+    }
+  },
+  "Publication": {
+    "Description": "DOI or URL of the primary reference publication describing the dataset.",
+    "DataType": "url"
+  },
+  "Research_Article_1_Link": {
+    "Description": "DOI or URL of the first highlighted research paper using this dataset.",
+    "DataType": "url"
+  },
+  "Research_Article_1_Title": {
+    "Description": "Title of the first highlighted research paper.",
+    "DataType": "string"
+  },
+  "Research_Article_1_Description": {
+    "Description": "Short abstract or takeaway of the first highlighted research paper.",
+    "DataType": "string"
+  },
+  "Research_Article_2_Link": {
+    "Description": "DOI or URL of the second highlighted research paper using this dataset.",
+    "DataType": "url"
+  },
+  "Research_Article_2_Title": {
+    "Description": "Title of the second highlighted research paper.",
+    "DataType": "string"
+  },
+  "Research_Article_2_Description": {
+    "Description": "Short abstract or takeaway of the second highlighted research paper.",
+    "DataType": "string"
+  },
+  "Platform": {
+    "Description": "Upstream hosting or distribution platform (e.g., OpenNeuro, INDI, IDA LONI, LORIS, RBC, CONP).",
+    "DataType": "string"
+  },
+  "Tip1": {
+    "Description": "Primary practical tip for accessing, organizing, or using the dataset.",
+    "DataType": "string"
+  },
+  "Tip2": {
+    "Description": "Secondary practical tip for researchers working with the dataset.",
+    "DataType": "string"
+  },
+  "anat": {
+    "Description": "Availability of structural/anatomical MRI (BIDS anat datatype, e.g., T1w/T2w).",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "rs-fMRI": {
+    "Description": "Availability of resting-state functional MRI (BIDS func datatype, task-rest).",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "t-fMRI": {
+    "Description": "Availability of task-based functional MRI (BIDS func datatype).",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "dwi": {
+    "Description": "Availability of diffusion-weighted MRI (BIDS dwi datatype).",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "eeg": {
+    "Description": "Availability of electroencephalography recordings (BIDS eeg datatype).",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "pet": {
+    "Description": "Availability of positron emission tomography imaging (BIDS pet datatype).",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "cognitive": {
+    "Description": "Availability of cognitive assessments (e.g., BIDS phenotype tabular files).",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "behavioural": {
+    "Description": "Availability of behavioural measures (e.g., BIDS beh/phenotype data).",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "genetics": {
+    "Description": "Availability of genetic or genomic data.",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "fluid_biomarkers": {
+    "Description": "Availability of CSF or blood-based fluid biomarkers.",
+    "Levels": {
+      "0": "Not available",
+      "1": "Available"
+    }
+  },
+  "Others": {
+    "Description": "Additional scales, instruments, or auxiliary modalities included with the dataset.",
+    "DataType": "string"
+  },
+  "Drawback": {
+    "Description": "Known limitations, access friction, or caveats researchers should consider.",
+    "DataType": "string"
+  },
+  "Goal": {
+    "Description": "Primary scientific objective stated by the dataset creators.",
+    "DataType": "string"
+  },
+  "LaunchYear": {
+    "Description": "Initial public release or study launch year.",
+    "Units": "year"
+  },
+  "Register": {
+    "Description": "URL to the official registration or Data Use Agreement (DUA) portal required before downloading restricted-access datasets.",
+    "DataType": "url"
+  },
+  "Script": {
+    "Description": "Reference download command (e.g., AWS CLI or aria2c) for open-access datasets; prefer neurodatahub-cli for managed downloads.",
+    "DataType": "string"
+  }
+}
