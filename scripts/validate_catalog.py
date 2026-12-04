@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate NeuroDataHub catalog metadata, BIDS-style sidecar, assets, and docs hooks.
+"""Validate NeuroDataHub catalog metadata, BIDS-style sidecar, assets, and sitemap.
 
 Zero-dependency Python 3.12 script (standard library only) designed to run locally
 and in GitHub Actions CI without requiring pytest or Node.js.
@@ -8,7 +8,6 @@ and in GitHub Actions CI without requiring pytest or Node.js.
 from __future__ import annotations
 
 import csv
-import importlib.util
 import json
 import re
 import sys
@@ -23,7 +22,6 @@ RECOMMENDATIONS_PATH = ROOT / "docs" / "assets" / "goto2.csv"
 IMAGES_DIR = ROOT / "docs" / "assets" / "images"
 INDEX_HTML = ROOT / "index.html"
 SITEMAP_XML = ROOT / "sitemap.xml"
-SPHINX_EXT = ROOT / "documentation" / "_ext" / "dataset_pages.py"
 
 MODALITY_COLUMNS = [
     "anat",
@@ -209,33 +207,6 @@ def validate_html_and_sitemap(errors: list[str]) -> None:
                     errors.append(f"sitemap.xml points to missing local file: {rel}")
 
 
-def validate_sphinx_extension(rows: list[dict[str, str]], errors: list[str]) -> None:
-    """Smoke-test documentation/_ext/dataset_pages.py helper functions."""
-    if not SPHINX_EXT.exists():
-        errors.append("Missing Sphinx extension: documentation/_ext/dataset_pages.py")
-        return
-
-    spec = importlib.util.spec_from_file_location("dataset_pages", SPHINX_EXT)
-    if spec is None or spec.loader is None:
-        errors.append("Failed to load documentation/_ext/dataset_pages.py")
-        return
-
-    module = importlib.util.module_from_spec(spec)
-    prev_bytecode = sys.dont_write_bytecode
-    sys.dont_write_bytecode = True
-    try:
-        spec.loader.exec_module(module)
-    finally:
-        sys.dont_write_bytecode = prev_bytecode
-
-    if rows:
-        sample = rows[0]
-        slug = module._slug(sample["DATASET"])
-        rendered = module._render(sample)
-        if not slug or f"# {sample['DATASET'].strip()}" not in rendered:
-            errors.append("Sphinx dataset_pages._render() produced unexpected output")
-
-
 def main() -> int:
     errors: list[str] = []
     warnings: list[str] = []
@@ -244,7 +215,6 @@ def main() -> int:
     validate_csv_files(errors)
     validate_images(rows, errors, warnings)
     validate_html_and_sitemap(errors)
-    validate_sphinx_extension(rows, errors)
 
     for warning in warnings:
         print(f"WARNING: {warning}")

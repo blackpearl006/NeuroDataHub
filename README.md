@@ -37,7 +37,6 @@ NeuroDataHub/
 │   ├── css/                          # Modular stylesheets (base, navigation, hero, datasets, modal, pages, version-history)
 │   └── js/                           # Modular ES-module app (config, parsers, charts, clipboard, app, components/)
 ├── documentation/                    # Read the Docs / Sphinx documentation source (Furo + MyST)
-│   └── _ext/dataset_pages.py         # Auto-generates one Sphinx page per row of data_updated.tsv
 ├── scripts/
 │   └── validate_catalog.py           # Zero-dependency catalog, BIDS sidecar, asset & sitemap validator
 ├── AGENTS.md                         # Canonical instructions for AI coding agents

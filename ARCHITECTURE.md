@@ -1,6 +1,6 @@
 # Architecture
 
-NeuroDataHub is a zero-build static web application paired with a Sphinx documentation site. Both consume a single BIDS-style tabular dataset catalog.
+NeuroDataHub is a zero-build static web application paired with a Sphinx documentation site, backed by a BIDS-style tabular dataset catalog.
 
 ## High-Level Data Flow
 
@@ -9,13 +9,12 @@ flowchart LR
     TSV["docs/assets/data_updated.tsv"] --> Parsers["docs/js/parsers.js (cache: no-store)"]
     Sidecar["docs/assets/data_updated.json (BIDS sidecar)"] --> Validator["scripts/validate_catalog.py"]
     TSV --> Validator
-    TSV --> SphinxExt["documentation/_ext/dataset_pages.py"]
     Demo["docs/assets/demographics_summary.csv"] --> Parsers
     Recs["docs/assets/goto2.csv"] --> Parsers
     Parsers --> App["docs/js/app.js (Vue 2 root)"]
     App --> Components["docs/js/components/*.js"]
     App --> Charts["docs/js/charts.js (Chart.js)"]
-    SphinxExt --> RTD["Read the Docs (Furo + MyST)"]
+    Docs["documentation/*.md"] --> RTD["Read the Docs (Furo + MyST)"]
 ```
 
 ## Layers
@@ -48,8 +47,8 @@ No bundler or build step is required — browsers load native ES modules directl
   - `app.js`: Root Vue 2 instance managing state, filters, reactive `windowWidth` resize tracking, noUiSlider, modal lifecycle, and keyboard shortcuts.
 
 ### 3. Documentation & CI (`documentation/`, `scripts/`, `.github/`)
-- **`documentation/_ext/dataset_pages.py`**: Sphinx extension hooked to `builder-inited` that generates `documentation/datasets/pages/{slug}.md` (gitignored) directly from `docs/assets/data_updated.tsv`, guaranteeing docs cannot drift from the catalog.
-- **`scripts/validate_catalog.py`**: Standard-library-only CI gate validating TSV/sidecar parity, CSV structure, image hygiene (zero orphans), HTML/sitemap local links, and Sphinx helper output.
+- **`documentation/`**: User guides and CLI documentation built with Sphinx (`Furo` + `MyST`, `nitpicky = True`, `-W`). Individual dataset browsing stays exclusively in the interactive web app rather than duplicated static Sphinx pages.
+- **`scripts/validate_catalog.py`**: Standard-library-only CI gate validating TSV/sidecar parity, CSV structure, image hygiene (zero orphans), and HTML/sitemap local links.
 - **Workflows**:
   - `.github/workflows/validate.yml`: Runs `scripts/validate_catalog.py`.
   - `.github/workflows/docs.yml`: Builds Sphinx docs with `-W --keep-going`.

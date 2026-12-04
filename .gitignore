@@ -1,6 +1,5 @@
 # Documentation build
 documentation/_build/
-documentation/datasets/pages/
 
 # Python bytecode & virtual environments
 __pycache__/

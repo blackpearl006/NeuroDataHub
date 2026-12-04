@@ -17,7 +17,7 @@ Canonical guidance for AI coding agents (Codex, Claude Code, Antigravity, Copilo
 
 | File | Role |
 | --- | --- |
-| `docs/assets/data_updated.tsv` | Primary catalog (53 tab-separated columns, 1 row per dataset). Consumed by both the web app and `documentation/_ext/dataset_pages.py`. |
+| `docs/assets/data_updated.tsv` | Primary catalog (53 tab-separated columns, 1 row per dataset) consumed by the web app. |
 | `docs/assets/data_updated.json` | BIDS-style JSON sidecar documenting all 53 TSV columns (`Description`, `Units`, `Levels`). Must stay in 1:1 key parity with the TSV header. |
 | `docs/assets/demographics_summary.csv` | Pre-aggregated age histogram buckets and sex counts (`dataset,chart,label,count`). |
 | `docs/assets/goto2.csv` | Curated pathology-to-dataset recommendations shown on the Dataset Helper page. |
@@ -28,7 +28,7 @@ Canonical guidance for AI coding agents (Codex, Claude Code, Antigravity, Copilo
 | `docs/js/components/*.js` | Modular Vue 2 components (`DatasetModal`, `DatasetHelperPage`, `SubmitDatasetPage`, `CliPage`, `VersionHistoryPage`). |
 | `docs/js/app.js` | Vue 2 root orchestrator. |
 | `docs/css/*.css` | Modular stylesheets loaded in cascade order (`base`, `navigation`, `hero`, `datasets`, `modal`, `pages`, `version-history`). |
-| `scripts/validate_catalog.py` | Zero-dependency validator for TSV/sidecar parity, CSVs, orphaned images, HTML/sitemap links, and Sphinx helper smoke checks. |
+| `scripts/validate_catalog.py` | Zero-dependency validator for TSV/sidecar parity, CSVs, orphaned images, and HTML/sitemap links. |
 
 ---
 
@@ -62,7 +62,7 @@ Verified from `.github/labeler.yml` and `.github/pull_request_template.md`:
 ## 5. Verification Commands (Run Before Finishing)
 
 ```bash
-# 1. Validate catalog TSV, BIDS sidecar, CSVs, images, HTML links, sitemap, and Sphinx helper
+# 1. Validate catalog TSV, BIDS sidecar, CSVs, images, HTML links, and sitemap
 python3 scripts/validate_catalog.py
 
 # 2. Build Sphinx docs with warnings-as-errors (matches CI and Read the Docs)

@@ -14,7 +14,6 @@ overview
 quickstart
 browsing
 downloading
-datasets/index
 atlases
 contributing
 faq

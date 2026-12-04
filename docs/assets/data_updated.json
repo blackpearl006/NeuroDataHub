@@ -1,6 +1,6 @@
 {
   "DATASET": {
-    "Description": "Unique short identifier for the neuroimaging dataset. Also used to resolve the dataset thumbnail at docs/assets/images/{DATASET}.png (falls back to indi.png, e.g. for FCON1000) and the Sphinx page slug.",
+    "Description": "Unique short identifier for the neuroimaging dataset. Also used to resolve the dataset thumbnail at docs/assets/images/{DATASET}.png (falls back to indi.png, e.g. for FCON1000).",
     "DataType": "string"
   },
   "Abbreviation": {

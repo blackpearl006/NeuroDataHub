@@ -2,7 +2,7 @@
 
 Dataset metadata is stored as a BIDS-style tabular pair:
 
-- `docs/assets/data_updated.tsv` — one row per dataset (read by both the web app and these docs).
+- `docs/assets/data_updated.tsv` — one row per dataset (read by the web app).
 - `docs/assets/data_updated.json` — BIDS-style JSON sidecar documenting all 53 columns, units, and allowed levels.
 
 To add or update a dataset:
