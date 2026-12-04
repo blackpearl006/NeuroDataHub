@@ -1,6 +1,13 @@
-
 # Documentation build
 documentation/_build/
-documentation/datasets/pages/
 
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# OS metadata
 .DS_Store
+Thumbs.db

@@ -1,0 +1,213 @@
+/* ==========================================================================
+   BASE STYLES: Reset, typography, page containers, footer, utilities
+   ========================================================================== */
+
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Page Content Styling */
+.page-content {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.page-header p {
+  font-size: 1.2rem;
+  color: #64748b;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ======================
+   ARTICLE PLACEHOLDER STYLES
+   ====================== */
+
+.article-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.coming-soon {
+  text-align: center;
+  max-width: 500px;
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.coming-soon i {
+  font-size: 3rem;
+  color: #3b82f6;
+  margin-bottom: 1rem;
+}
+
+.coming-soon h3 {
+  font-size: 1.5rem;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.coming-soon p {
+  color: #64748b;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.external-link:hover {
+  color: #2563eb;
+}
+
+.footer {
+  background: #f9fafb;
+  padding: 2.5rem 1rem;
+  font-size: 0.95rem;
+  color: #374151;
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 768px) {
+  .footer-container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.footer a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-left p {
+  margin: 0.3rem 0;
+}
+
+.footer-right {
+  max-width: 600px;
+}
+
+.footer-right h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+}
+
+.footer-right details {
+  margin-bottom: 1rem;
+  background: #f3f4f6;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+}
+
+.footer-right summary {
+  font-weight: 600;
+  cursor: pointer;
+  color: #1f2937;
+  list-style: none;
+}
+
+.footer-right summary::-webkit-details-marker {
+  display: none;
+}
+
+.footer-right summary::after {
+  content: " ▼";
+  font-size: 0.7rem;
+}
+
+.footer-right details[open] summary::after {
+  content: " ▲";
+}
+
+.citation {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.bibtex {
+  background: #e5e7eb;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  font-family: "Courier New", Courier, monospace;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  margin-top: 0.5rem;
+}
+
+.fade-expand-enter-active, .fade-expand-leave-active {
+    transition: opacity 0.25s, max-height 0.32s cubic-bezier(.4,2,.6,1);
+}
+.fade-expand-enter, .fade-expand-leave-to {
+    opacity: 0;
+    max-height: 0;
+}
+.fade-expand-enter-to, .fade-expand-leave {
+    opacity: 1;
+    max-height: 200px;
+}
+
+@media (max-width: 768px) {
+    .hide-on-mobile {
+        display: none !important;
+    }
+}

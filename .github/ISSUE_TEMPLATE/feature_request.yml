@@ -1,0 +1,20 @@
+name: Feature / Enhancement Request
+description: Suggest an improvement to the web catalog, BIDS metadata, or documentation
+title: "[ENH] "
+labels: ["T.1 - Enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What workflow or researcher need does this improve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature or BIDS enhancement you have in mind.
+    validations:
+      required: true

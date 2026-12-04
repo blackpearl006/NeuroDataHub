@@ -1,0 +1,245 @@
+/* ==========================================================================
+   NAVIGATION STYLES: Sidebar drawer, toggle button, overlay, sticky navbar
+   ========================================================================== */
+
+/* ======================
+   SIDEBAR STYLES
+   ====================== */
+
+/* Hamburger Menu Button */
+.sidebar-toggle {
+  position: fixed;
+  top: 1rem;
+  right: 0;
+  z-index: 1001;
+  background: #1e293b;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  width: 60px;
+  height: 50px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  box-shadow: -2px 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.sidebar-toggle:hover {
+  background: #334155;
+  box-shadow: -2px 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.hamburger-line {
+  width: 22px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-toggle.active .hamburger-line:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.sidebar-toggle.active .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.sidebar-toggle.active .hamburger-line:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Move toggle button when sidebar is open */
+.sidebar-toggle.active {
+  right: 280px;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -280px;
+  width: 280px;
+  height: 100vh;
+  background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+  color: white;
+  z-index: 1000;
+  transition: right 0.3s ease, opacity 0.3s ease;
+  overflow-y: auto;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.1);
+  opacity: 1;
+}
+
+.sidebar.open {
+  right: 0;
+}
+
+.sidebar.closing {
+  opacity: 0;
+}
+
+.sidebar-header {
+  padding: 2rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.sidebar-header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-nav li {
+  margin: 0;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  color: #cbd5e1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.sidebar-nav a:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #f1f5f9;
+  border-left-color: #3b82f6;
+}
+
+.sidebar-nav a.active {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+  border-left-color: #3b82f6;
+}
+
+.sidebar-nav i {
+  width: 20px;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.nav-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 1rem 0;
+}
+
+.nav-section-title {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+/* Sidebar Overlay */
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.sidebar-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Main Content Adjustments */
+.main-content {
+  transition: margin-right 0.3s ease;
+  min-height: 100vh;
+}
+
+.navbar.sidebar-open {
+  margin-right: 280px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    background-color: #ffffffcc;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.clarity-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.clarity-link {
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.clarity-link:hover {
+    color: #2563eb;
+}
+
+/* ======================
+   RESPONSIVE STYLES
+   ====================== */
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100vw;
+    right: -100vw;
+  }
+
+  .navbar.sidebar-open {
+    margin-right: 0;
+  }
+
+  .sidebar-toggle.active {
+    right: calc(100vw - 60px);
+    border-radius: 0 8px 8px 0;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

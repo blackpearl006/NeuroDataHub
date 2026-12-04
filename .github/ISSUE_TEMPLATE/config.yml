@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: NeuroDataHub CLI Issues
+    url: https://github.com/blackpearl006/neurodatahub-cli/issues
+    about: Report download or CLI issues in the neurodatahub-cli repository.
+  - name: NeuroDataHub Discussions
+    url: https://github.com/blackpearl006/neurodatahub-cli/discussions
+    about: Ask questions or discuss datasets with the community.

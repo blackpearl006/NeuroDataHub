@@ -1,21 +1,23 @@
 # Contributing a dataset
 
-Dataset information is in one file: `docs/assets/data_updated.tsv`.
-One row is one dataset. The web app and these docs both read this file.
+Dataset metadata is stored as a BIDS-style tabular pair:
 
-1. Add a row with the dataset's metadata.
-2. Add a logo at `docs/assets/images/{dataset name}.png` (optional; a default image is used if missing).
-3. Open a pull request.
+- `docs/assets/data_updated.tsv` — one row per dataset (read by the web app).
+- `docs/assets/data_updated.json` — BIDS-style JSON sidecar documenting all 53 columns, units, and allowed levels.
 
-Report problems or ask for a dataset in the [issue tracker](https://github.com/blackpearl006/NeuroDataHub/issues).
+To add or update a dataset:
 
-```{note}
-This page is a stub. A column-by-column guide to the TSV will be added.
-```
+1. Check column definitions in `docs/assets/data_updated.json`.
+2. Add or edit a row in `docs/assets/data_updated.tsv` (cohort-level metadata only; never commit scans or subject-level data, and link official DUA portals via `Register` when required).
+3. Optionally add a logo at `docs/assets/images/{dataset name}.png` (missing logos fall back to `docs/assets/images/indi.png`).
+4. Validate your changes locally and open a pull request.
 
-## Build these docs locally
+Report problems or request a dataset in the [issue tracker](https://github.com/blackpearl006/NeuroDataHub/issues).
+
+## Validate and build docs locally
 
 ```bash
+python3 scripts/validate_catalog.py
 pip install -r documentation/requirements.txt
 sphinx-build -W --keep-going -b html documentation documentation/_build/html
 ```
